@@ -1,0 +1,39 @@
+<head>
+    <?php wp_head(); // WordPress hook for adding scripts, styles, and metadata ?>
+    <link rel="stylesheet" href="<?php echo get_stylesheet_uri(); ?>" type="text/css" media="all" />
+    <?php get_header('white'); ?>
+</head>
+
+<main class="container mx-auto py-8 px-4 mt-4">
+    <?php if (have_posts()) : ?>
+        <?php while (have_posts()) : the_post(); ?>
+            <div class="flex flex-col items-center lg:px-24 lg:py-20">
+                <!-- Post Title -->
+                <div class="lg:w-4/6 flex justify-center items-center flex-wrap ">
+                    <h1 class="text-5xl font-semibold mb-4 text-center"><?php the_title(); ?></h1>
+                    <p class="text-black text-center opacity-60 mb-8">
+                        <?php echo get_the_date(); ?> by <?php the_author(); ?>
+                    </p>
+                </div>
+
+                <!-- Featured Image -->
+                <div class="lg:w-5/6 rounded-[3rem] overflow-hidden object-contain mb-10">
+                    <?php the_post_thumbnail('large', ['class' => 'w-full h-auto']); ?>
+                </div>
+
+                <!-- Post Content -->
+                <div class="prose">
+                    <?php the_content(); ?>
+
+                    <div class="my-3 py-2">
+                     <p class="font-medium">Last Updated On:   <?php the_modified_date(); ?></p>
+                    </div>
+                </div>
+            </div>
+        <?php endwhile; ?>
+    <?php else : ?>
+        <p class="text-center text-gray-600 max-w-none">No posts found.</p>
+    <?php endif; ?>
+</main>
+
+<?php get_footer('single'); // Load the footer ?>
