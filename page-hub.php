@@ -15,8 +15,13 @@
         clip-path: ellipse(250% 100% at 50% 0%);
       }
     </style>
-  <div class="hidden lg:flex"><?php get_header();?></div> 
-  <div class="lg:hidden"><?php get_header('white');?></div> 
+
+<div class="lg:hidden">
+    <?php get_header('white'); ?>
+</div>
+<div class="hidden lg:block">
+    <?php get_header(); ?>
+</div>
   </head>
   <body class="min-h-screen flex flex-col bg-gray-100 overflow-x-hidden ">
     <!-- Header Section -->
@@ -27,7 +32,7 @@
 
 
     <!-- Main Content -->
-    <main id="blog_card" class="  flex flex-col items-center w-full py-10 px-4  mb-64 lg:mb-0 relative z-10 clip-top-div bg-gray-100">
+    <main id="blog_card" class="  flex flex-col items-center w-full py-10 px-4  mb-[56rem] lg:mb-0 relative z-10 clip-top-div bg-gray-100">
       <div class="mb-8 mt-6 lg:mt-0">
       <h1 class="text-6xl lg:text-4xl font-bold text-center mt-4 ">Latest Blogs</h1>
       </div>
@@ -43,16 +48,16 @@
     // Custom Query for Blog Posts
     $blog_query = new WP_Query(array(
         'post_type' => 'post', // Fetch only blog posts
-        'posts_per_page' => 6, // Limit the number of posts per page
+
         'paged' => get_query_var('paged') ? get_query_var('paged') : 1, // Handle pagination
     ));
 
     if ($blog_query->have_posts()) :
         while ($blog_query->have_posts()) : $blog_query->the_post(); ?>
             <!-- Individual Blog Card -->
-            <div class="h-[43vh] w-10/12 lg:w-11/12 lg:h-[70vh] pt-8 px-8 lg:pt-2.5 lg:px-2.5 bg-white shadow-lg rounded-[4rem] lg:rounded-[3rem] overflow-hidden flex flex-col  items-center">
+            <div class="h-[43vh] w-10/12 lg:h-[539px] lg:w-[404px] pt-8 px-8 lg:pt-2.5 lg:px-2.5 bg-white shadow-lg rounded-[4rem] lg:rounded-[3rem] overflow-hidden flex flex-col  items-center">
                 <!-- Featured Image -->
-                <div class="w-full h-3/4 overflow-hidden rounded-[4rem] lg:rounded-[3rem] flex ">
+                <div class="w-full h-3/4 lg:h-[343px] lg:w-[380px] overflow-hidden rounded-[4rem] lg:rounded-[3rem] flex ">
                     <?php if (has_post_thumbnail()) : ?>
                         <a href="<?php the_permalink(); ?>" class="block w-full h-full">
                             <img src="<?php the_post_thumbnail_url('medium'); ?>" alt="<?php the_title(); ?>" class="h-full w-full object-fill rounded-[3rem]">
@@ -60,15 +65,15 @@
                     <?php endif; ?>
                 </div>
 
-                <div class="flex flex-col items-center mt-4 pb-4 h-1/4">
+                <div class="flex flex-col items-center mt-2 pb-4 ">
                   <!-- Post Category and Date -->
-                   <div class="flex flex-col  w-full text-3xl text-center text-gray-400">
+                   <div class="flex flex-col  w-full text-3xl lg:text-lg text-center text-gray-400">
                     <p><?php echo get_the_category_list(', '); ?></p>
                     <p><?php echo get_the_date(); ?></p>
                    </div>
 
                    <!-- title -->
-                   <div class="flex  text-5xl  mt-4 text-center ">
+                   <div class="flex  text-5xl lg:text-2xl  mt-4 text-center ">
                     <h1>
                       <a href="<?php the_permalink(); ?>" class="hover:text-blue-500">
                             <?php the_title(); ?>
@@ -92,24 +97,24 @@
 
 
       <!-- Reviews Section -->
-      <section id="reviews" class=" container mx-auto py-36 mt-20 mb-[43rem] lg:mb-0 lg:py-12">
+      <section id="reviews" class="hidden lg:flex flex-col container mx-auto py-36 mt-20 mb-[43rem] lg:mb-0 lg:py-12">
   <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
   <div class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-64">
     <?php
     $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => 8));
     if ($reviews_query->have_posts()) :
       while ($reviews_query->have_posts()) : $reviews_query->the_post(); ?>
-        <div class="min-h-[30vh] max-h-[30vh] bg-white shadow-lg rounded-[6rem] flex flex-col w-full">
+        <div class=" lg:w-[278px] lg:h-[312px] bg-white shadow-lg rounded-[6rem] lg:rounded-[3rem] flex flex-col ">
 
         <!-- head -->
-         <div class="flex h-1/4 w-full gap-16 items-center p-4 ">
-             <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-32 h-32  rounded-full  object-contain">
-             <h3 class="text-5xl  font-medium text-[#0B161C]"><?php the_title(); ?></h3> 
+         <div class="flex   gap-16 items-center p-3 lg:p-2 ">
+             <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-16 h-16  rounded-full  object-contain">
+             <h3 class="text-5xl lg:text-xl font-medium text-[#0B161C]"><?php the_title(); ?></h3> 
          </div>
 
          <!-- content -->
-          <div class="w-full line-clamp-[10] px-4 pt-4">
-          <p class="text-[#757575] text-3xl"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
+          <div class="w-full h-full px-4 py-4 lg:py-2 lg:px-3 lg:rounded-[3rem]">
+          <p class="text-[#757575] text-3xl lg:text-sm"><?php echo wp_trim_words(get_the_content(), 50, '...'); ?></p>
           </div>
 
 
@@ -121,6 +126,42 @@
     wp_reset_postdata(); ?>
   </div>
 </section>
+
+
+<!-- review sm -->
+<section id="reviews" class=" lg:hidden container mx-auto py-36 mt-20 mb-[30rem] lg:mb-0 lg:py-12">
+  <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
+  <div id="reviews-container" class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-64">
+    <?php
+    $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => -1)); // Get all reviews
+    if ($reviews_query->have_posts()) :
+      $count = 0;
+      while ($reviews_query->have_posts()) : $reviews_query->the_post();
+        $count++;
+        ?>
+        <div class="review-card min-h-[30vh] max-h-[30vh] bg-white shadow-lg rounded-[6rem] flex flex-col w-full <?php echo ($count > 3) ? 'hidden' : ''; ?>">
+          <!-- Head -->
+          <div class="flex h-1/4 w-full gap-16 items-center p-4">
+            <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-32 h-32 rounded-full object-contain">
+            <h3 class="text-5xl font-medium text-[#0B161C]"><?php the_title(); ?></h3>
+          </div>
+
+          <!-- Content -->
+          <div class="w-full  px-8  pt-4">
+            <p class="text-[#757575] text-3xl"><?php echo wp_trim_words(get_the_content(), 80, '...'); ?></p>
+          </div>
+        </div>
+      <?php endwhile;
+    else : ?>
+      <p class="text-center col-span-3 text-gray-500">No reviews available at the moment.</p>
+    <?php endif;
+    wp_reset_postdata(); ?>
+  </div>
+  <div class="flex justify-center">
+    <button id="load-more-reviews" class="bg-white text-black shadow-lg px-20 py-6 rounded-full text-3xl ">Load More</button>
+  </div>
+</section>
+
 
 
     </main>
