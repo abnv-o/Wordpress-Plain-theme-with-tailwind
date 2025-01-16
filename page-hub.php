@@ -220,24 +220,24 @@
 
 <!-- text -->
 
-<div class="h-full flex flex-col  items-start justify-center lg:justify-start   px-20 py-10 lg:px-0 lg:py-0">
+<div class="h-full flex flex-col  items-start justify-start px-0 py-0 gap-1">
   <h1 class="text-8xl  font-bold lg:hidden">Subscribe to </h1>
   <h1 class="text-5xl  font-bold hidden lg:flex">Subscribe to our </h1>
   <h1 class="text-8xl  font-bold lg:hidden">our newsletter</h1>
   <h1 class="text-5xl  font-bold hidden lg:flex">our newsletter</h1>
-  <p class="opacity-50 my-4 w-full text-3xl lg:text-xl lg:w-3/4">
+  <p class="opacity-50 mt-4 text-xl w-3/4 pr-24  ">
   Want to get special offers before they ran out? Subscribe to our email to get exclusive discounts and new features
   </p>
   
-  <div class="flex flex-col lg:flex-row mt-6 w-full  gap-8 lg:gap-2">
+  <div class="flex flex-col lg:flex-row mt-14 w-full  gap-8 lg:gap-2">
     <input
       type="email"
       placeholder="Enter your email"
-      class="w-full lg:w-6/12 text-3xl px-8 py-10 lg:px-4 lg:py-2  lg:text-lg bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
+      class="w-full lg:w-6/12 text-3xl px-4 py-4  lg:text-lg bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
     /> 
 
     <button
-      class=" bg-white text-3xl lg:text-lg py-10 px-8 lg:px-4 lg:py-2  text-[#0080FF] font-medium  rounded-full hover:bg-gray-200 transition-all"
+      class=" bg-white text-3xl lg:text-lg px-4 py-4  text-[#0080FF] font-medium  rounded-full hover:bg-gray-200 transition-all"
     >
       Subscribe
     </button>
@@ -268,13 +268,13 @@
 
  <div class="flex flex-col mt-12 w-full gap-8">
   <!-- Google Play Button -->
-  <button class="bg-white text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4">
+  <button class="getAppButton bg-white  text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4 hover:bg-gray-200 z-40">
     <img src="<?php echo get_template_directory_uri(); ?>/assets/playstore.png" alt="Travel Animator Playstore" class="w-10 h-10 object-contain">
     Google Play 
   </button>
 
   <!-- App Store Button -->
-  <button class="bg-white text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4">
+  <button class="getAppButton bg-white  text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4 hover:bg-gray-200 z-40">
     <img src="<?php echo get_template_directory_uri(); ?>/assets/appstore.png" alt="Travel Animator App Store" class="w-10 h-10 object-contain">
     App Store 
   </button>
@@ -312,6 +312,20 @@
         card.classList.remove('hidden'); // Show all hidden cards
       });
       loadMoreButton.style.display = 'none'; // Hide the Load More button after all cards are shown
+    });
+  });
+
+  document.querySelectorAll(".getAppButton").forEach(button => {
+    button.addEventListener("click", function () {
+      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/android/i.test(userAgent)) {
+        // Redirect to Google Play Store
+        window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+      } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+        // Redirect to Apple App Store
+        window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+      }
     });
   });
 </script>
