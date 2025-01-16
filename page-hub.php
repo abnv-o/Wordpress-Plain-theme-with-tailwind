@@ -23,7 +23,7 @@
     <?php get_header(); ?>
 </div>
   </head>
-  <body class="min-h-screen flex flex-col bg-gray-100 overflow-x-hidden ">
+  <body class="min-h-screen flex flex-col bg-gray-100 overflow-x-hidden relative ">
     <!-- Header Section -->
     
 
@@ -32,14 +32,12 @@
 
 
     <!-- Main Content -->
-    <main id="blog_card" class="  flex flex-col items-center w-full py-10 px-4  mb-[56rem] lg:mb-0 relative z-10 clip-top-div bg-gray-100">
+    <main id="blog_card" class="  flex flex-col items-center w-full py-10 px-4  mb-0 lg:mb-0 relative z-10 clip-top-div bg-gray-100 ">
       <div class="mb-8 mt-6 lg:mt-0">
       <h1 class="text-6xl lg:text-4xl font-bold text-center mt-4 ">Latest Blogs</h1>
       </div>
     
-      <div class="mb-8 px-52  ">
-      <p class="text-black opacity-30 text-center text-3xl lg:text-xl  ">Discover trending topics, app features, and expert insights curated just for you.</p>
-      </div>
+      
       
 
       <!-- Blog Posts Grid -->
@@ -67,13 +65,13 @@
 
                 <div class="flex flex-col items-center mt-2 pb-4 ">
                   <!-- Post Category and Date -->
-                   <div class="flex flex-col  w-full text-3xl lg:text-lg text-center text-gray-400">
+                   <div class="flex flex-col  w-full text-3xl lg:text-sm text-center text-gray-400">
                     <p><?php echo get_the_category_list(', '); ?></p>
                     <p><?php echo get_the_date(); ?></p>
                    </div>
 
                    <!-- title -->
-                   <div class="flex  text-5xl lg:text-2xl  mt-4 text-center ">
+                   <div class="flex  text-5xl lg:text-xl font-medium  mt-4 text-center ">
                     <h1>
                       <a href="<?php the_permalink(); ?>" class="hover:text-blue-500">
                             <?php the_title(); ?>
@@ -107,7 +105,7 @@
         <div class=" lg:w-[278px] lg:h-[312px] bg-white shadow-lg rounded-[6rem] lg:rounded-[3rem] flex flex-col ">
 
         <!-- head -->
-         <div class="flex   gap-16 items-center p-3 lg:p-2 ">
+         <div class="flex   gap-6 items-center p-3 lg:p-2 ">
              <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-16 h-16  rounded-full  object-contain">
              <h3 class="text-5xl lg:text-xl font-medium text-[#0B161C]"><?php the_title(); ?></h3> 
          </div>
@@ -129,7 +127,7 @@
 
 
 <!-- review sm -->
-<section id="reviews" class=" lg:hidden container mx-auto py-36 mt-20 mb-[30rem] lg:mb-0 lg:py-12">
+<section id="reviews" class=" lg:hidden container mx-auto pt-36 mt-20 mb-64 lg:mb-0 lg:py-12">
   <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
   <div id="reviews-container" class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-64">
     <?php
@@ -157,60 +155,63 @@
     <?php endif;
     wp_reset_postdata(); ?>
   </div>
-  <div class="flex justify-center">
-    <button id="load-more-reviews" class="bg-white text-black shadow-lg px-20 py-6 rounded-full text-3xl ">Load More</button>
+  <div class="flex justify-center mb-[60rem]">
+    <button id="load-more-reviews" class="bg-white text-black shadow-lg px-20 py-6 rounded-full text-3xl ">View More</button>
   </div>
 </section>
 
 
 
+ 
+
     </main>
-
-
 
 
     <!-- newsletter -->
 
-    <div class="lg:hidden flex flex-col-reverse lg:flex-row lg:items-center  h-[70vh] w-full lg:w-3/4  bottom-[60rem]    bg-gradient-to-br from-[#0080FF] to-[#00AEFF]  text-white rounded-[3rem] absolute z-30   ">
+ <div class="lg:hidden flex flex-col   h-[1400px] w-full    bg-gradient-to-br from-[#0080FF] to-[#00AEFF]  text-white rounded-[3rem] absolute z-30  bottom-[65rem] overflow-hidden    ">
+  <div class="flex flex-col w-full h-full px-10 py-10  rounded-[3rem]  relative">
 
-    <!-- image -->
-    <div class="w-full lg:w-1/2 overflow-hidden rounded-[3rem] absolute z-20">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/newsletter.png" alt="Travel Animator Newsletter" class="lg:hidden object-fill lg:object-contain">
-    </div>
+  
+<!-- heading -->
+ <div class="flex w-full font-bold mt-8 ">
+  <h1 class="text-8xl">Subscribe to<br>our newsletter</h1>
+</div>
+<!-- para -->
+<div class="w-[540px] mt-8">
+  <p class="text-3xl opacity-50">Want to get special offers before they ran out? Subscribe to our email to get exclusive discounts and new features</p>
+</div>
+<!-- input box -->
+<div class="w-full flex flex-col  mt-24 gap-8 px-2">
+<input
+      type="email"
+      placeholder="Enter your email"
+      class="w-full py-10 px-8  text-4xl  bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
+    /> 
 
-    <!-- text -->
-    
-    <div class="h-full flex flex-col  items-start justify-start  px-20 py-32">
-      <h1 class="text-8xl  font-bold lg:hidden">Subscribe to </h1>
-      <h1 class="text-5xl  font-bold hidden lg:flex">Subscribe to our </h1>
-      <h1 class="text-8xl  font-bold lg:hidden">our newsletter</h1>
-      <h1 class="text-5xl  font-bold hidden lg:flex">our newsletter</h1>
-      <p class="opacity-50 my-4 w-full text-3xl lg:text-xl lg:w-3/4">
-      Want to get special offers before they ran out? Subscribe to our email to get exclusive discounts and new features
-      </p>
-      
-      <div class="flex flex-col lg:flex-row mt-6 w-full  gap-8 lg:gap-2 z-30">
-        <input
-          type="email"
-          placeholder="Enter your email"
-          class="w-full lg:w-6/12 text-3xl px-8 py-10 lg:px-4 lg:py-2  lg:text-xl bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
-        /> 
+    <button
+      class=" w-full py-10 bg-white text-4xl     text-[#0080FF] font-medium  rounded-full  transition-all"
+    >
+      Subscribe
+    </button>
+   
+</div>
 
-        <button
-          class=" bg-white text-3xl lg:text-xl py-10 px-8 lg:px-4 lg:py-2  text-[#0080FF] font-bold   rounded-full hover:bg-gray-200 transition-all"
-        >
-          Subscribe
-        </button>
-       
-      </div>
-    </div>
-    </div>
+<div class="w-full h-full absolute -bottom-1 right-0 overflow-hidden rounded-[3rem]">
+  <img src="<?php echo get_template_directory_uri(); ?>/assets/newsletter.png" alt="Travel Animator Newsletter" class="object-fill  h-full rounded-[3rem]">
+</div>
+</div>
+</div>
+
+
+
+   
 
     
 
      <!-- newsletter lg-->
 
-     <div class="hidden lg:flex flex-col-reverse lg:flex-row lg:items-center  w-full lg:w-3/4  bottom-[55rem]    bg-gradient-to-br from-[#0080FF] to-[#00AEFF]  text-white rounded-[3rem] absolute z-30   ">
+     <div class="hidden lg:flex flex-col-reverse lg:flex-row lg:items-center  w-full lg:w-11/12  bottom-[70rem]    bg-gradient-to-br from-[#0080FF] to-[#00AEFF]  text-white rounded-[3rem] absolute z-30  gap-8  ">
 
 <!-- image -->
 <div class="w-full lg:w-1/2 overflow-hidden rounded-[3rem]">
@@ -232,11 +233,11 @@
     <input
       type="email"
       placeholder="Enter your email"
-      class="w-full lg:w-6/12 text-3xl px-8 py-10 lg:px-4 lg:py-2  lg:text-xl bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
+      class="w-full lg:w-6/12 text-3xl px-8 py-10 lg:px-4 lg:py-2  lg:text-lg bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
     /> 
 
     <button
-      class=" bg-white text-3xl lg:text-xl py-10 px-8 lg:px-4 lg:py-2  text-[#0080FF] font-bold   rounded-full hover:bg-gray-200 transition-all"
+      class=" bg-white text-3xl lg:text-lg py-10 px-8 lg:px-4 lg:py-2  text-[#0080FF] font-medium  rounded-full hover:bg-gray-200 transition-all"
     >
       Subscribe
     </button>
@@ -248,64 +249,47 @@
 
 
  <!-- Above Footer -->
- <div class="relative w-full flex bg-[#0B0E1C] justify-center items-center m-0 overflow-hidden  pt-[10rem] pb-[20rem] z-0 lg:-top-14">
-    <!-- Blurred Circle -->
-    <div class="absolute w-[40vh] h-[45vh] bg-gradient-to-br from-[#0080FF] to-[#00AEFF] opacity-20 rounded-full blur-3xl"></div>
+ <div class="h-[1318px] w-full bg-[#0B0E1C] relative flex flex-col items-center justify-center pt-64 overflow-hidden lg:-top-16 ">
+<!-- blured circle -->
+ <div class="h-[665.7px] w-[665.7px] lg:h-[700px] lg:w-full bg-gradient-to-br from-[#00AEFF] to-[#0080FF] rounded-full opacity-30 blur-3xl absolute  ">
 
-    <!-- Main Content -->
-    <div class="z-10 flex flex-col justify-center items-center w-full h-full text-7xl text-white font-black gap-4 py-24">
-      <h1>JOIN</h1>
-      <h1>THE FUN</h1>
+ </div>
 
-      <!-- QR Code and Text -->
-      <div class="flex justify-start items-center bg-white rounded-3xl bg-opacity-5  border-2 border-gray-600  gap-4 lg:pt-22">
-        <!-- QR Code -->
-        <div class="hidden lg:flex w-1/2  items-center justify-center h-full">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/qrcode.png" alt="Travel Animator QR Code" class="object-contain">
-        </div>
+ <div class="z-20 flex flex-col justify-center items-center h-full w-ful text-white">
+<div>
+  <h1 class="text-8xl text-center font-black">
+    JOIN<br>THE FUN
+  </h1>
+ </div>
 
-        <!-- Text -->
-        <div class="hidden lg:flex  w-1/2  justify-start items-center text-lg font-normal h-full opacity-50">
-          <p>
-            Download <br> the app now
-          </p>
-        </div>
+ <div class="mt-8 text-3xl opacity-50">
+  Download the app and start creating
+ </div>
 
-        
-      </div>
+ <div class="flex flex-col mt-12 w-full gap-8">
+  <!-- Google Play Button -->
+  <button class="bg-white text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/playstore.png" alt="Travel Animator Playstore" class="w-10 h-10 object-contain">
+    Google Play 
+  </button>
 
-  
+  <!-- App Store Button -->
+  <button class="bg-white text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/appstore.png" alt="Travel Animator App Store" class="w-10 h-10 object-contain">
+    App Store 
+  </button>
+</div>
 
-      <!-- playstore -->
+<div class="lg:hidden w-full h-full absolute -bottom-22 z-30 flex justify-center overflow-hidden">
+  <img src="<?php echo get_template_directory_uri(); ?>/assets/planes.png" alt="Travel Animator " class="object-contain lg:hidden  ">
+</div>
 
-      <div class="flex flex-col items-center justify-center gap-4">
-        
-      <button
-          class="lg:hidden flex gap-4 justify-center items-center bg-white text-3xl lg:text-xl py-10 px-16    text-black font-bold   rounded-3xl hover:bg-gray-200 transition-all"
-        >
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/playstore.png" alt="Travel Animator QR Code" class="object-contain w-10 h-10">
-        Get The App
-        </button>
-       
+<div class="hidden lg:flex w- h- absolute  z-30  justify-center overflow-hidden">
+  <img src="<?php echo get_template_directory_uri(); ?>/assets/planes-lg.png" alt="Travel Animator " class="object-contain   ">
+</div>
 
-
-        <!-- app store -->
-     
-        <button
-          class="lg:hidden flex justify-center items-center gap-4 bg-white text-3xl lg:text-xl py-10 px-16   text-black font-bold   rounded-3xl hover:bg-gray-200 transition-all"
-        >
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/appstore.png" alt="Travel Animator QR Code" class="object-contain w-10 h-10">
-        Get The App
-    </button>
-      </div>
-
-    </div>
-
-    <!-- Plane Images -->
-     <div class="absolute -bottom-28  h-full w-full  lg:-bottom-5 z-30">
-     <img src="<?php echo get_template_directory_uri(); ?>/assets/planes.png" alt="Plane 1"
-     class="w-full h-wull object-contain" />
-     </div>
+</div>
+ 
     
   
   </div>
@@ -318,4 +302,17 @@
 
     <?php get_footer(); // WordPress footer hook for adding scripts ?>
   </body>
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const loadMoreButton = document.getElementById('load-more-reviews');
+    const hiddenCards = document.querySelectorAll('.review-card.hidden');
+
+    loadMoreButton.addEventListener('click', function () {
+      hiddenCards.forEach(card => {
+        card.classList.remove('hidden'); // Show all hidden cards
+      });
+      loadMoreButton.style.display = 'none'; // Hide the Load More button after all cards are shown
+    });
+  });
+</script>
 </html>

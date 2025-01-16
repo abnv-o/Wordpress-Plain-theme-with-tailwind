@@ -9,7 +9,7 @@
   <div class="w-full flex justify-between items-center px-6 py-4 z-10">
     <!-- Left Section -->
     <a href="<?php echo home_url(); ?>" class="w-1/2 flex items-center gap-4 ">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/logo.png" alt="Travel Animator Logo" class="h-20 w-20 lg:h-8 lg:w-8 object-contain">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/logo.png" alt="Travel Animator Logo" class="h-20 w-20 lg:h-12 lg:w-12 object-contain">
     <h1 class="text-4xl lg:text-2xl font-bold tracking-widest">Travel Animator</h1>
 </a>
 
@@ -20,7 +20,7 @@
       <p>Be Our Partner</p>
       <p>Be An Influencer</p>
       <button class="bg-[#6D93C657] bg-opacity-35 shadow-md rounded-3xl px-2.5 py-1.5 text-center">
-        Get The App
+Get the button
       </button>
     </div>
 
@@ -59,22 +59,25 @@
   <img src="<?php echo get_template_directory_uri(); ?>/assets/hub2.png" alt="hub banner" class="w-full h-full object-cover object-center">
   </div>
 
-  <div class="hidden lg:flex absolute bottom-56 left-[34rem] ">
+  <div class="hidden lg:flex  absolute bottom-56 w-full justify-center items-center"> 
+    <div class="py-5 px-16 bg-white shadow-lg rounded-full flex">
     <a
       href="<?php echo site_url('/'); ?>"
-      class="bg-white text-[#197BFF] text-xl  font-bold  py-5 px-16  rounded-full shadow-lg  text-center"
+      class=" text-[#197BFF] text-xl  font-bold       text-center"
     >
       Create video now 
     </a>
+    </div>
+    
   </div>
 
   <div class="hidden lg:flex absolute bottom-4 left-4 ">
     <button class="bg-[#6D93C657] bg-opacity-35 px-4 py-2  text-[#197BFF] rounded-l-3xl">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/appstore.png" alt="hub banner" class="w-full h-full object-cover object-center">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/apple.png" alt="hub banner" class="w-full h-full object-cover object-center">
     </button>
 
     <button class="bg-[#6D93C657] bg-opacity-35 px-4 py-2  text-[#197BFF] rounded-r-3xl">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/playstore.png" alt="hub banner" class="w-full h-full object-cover object-center">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/android.png" alt="hub banner" class="w-full h-full object-cover object-center">
     </button>
   </div>
 

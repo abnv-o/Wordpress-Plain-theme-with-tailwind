@@ -1,266 +1,354 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <?php wp_head(); // WordPress hook for adding scripts, styles, and metadata ?>
-    <link rel="stylesheet" href="<?php echo get_stylesheet_uri(); ?>" type="text/css" media="all" />
-    <style>
-      /* Styling for the semi-circular bottom curve */
-      .clip-top-div {
-        clip-path: ellipse(250% 100% at 50% 0%);
-      }
-    </style>
-    <div class="hidden lg:flex"><?php get_header();?></div> 
-    <div class="lg:hidden"><?php get_header('white');?></div>
-  </head>
-  <body class="min-h-screen flex flex-col bg-gray-100 overflow-x-hidden ">
-    <!-- Header Section -->
-    
 
-    <div class="relative flex flex-col items-center ">
+<head>
+  <?php wp_head(); // WordPress hook for adding scripts, styles, and metadata 
+  ?>
+  <link rel="stylesheet" href="<?php echo get_stylesheet_uri(); ?>" type="text/css" media="all" />
+  <style>
+    /* Styling for the semi-circular bottom curve */
+    .clip-top-div {
+      clip-path: ellipse(250% 100% at 50% 0%);
+    }
+  </style>
+  <?php get_header('home'); ?>
+</head>
 
+<body class="min-h-screen flex flex-col bg-[#0B161C] overflow-x-hidden text-[#FDFDFD] ">
 
-
+  <!-- Header Section -->
+  <div class="relative flex flex-col items-center ">
     <!-- Main Content -->
-    <main id="blog_card" class=" flex flex-col items-center w-full py-10 px-4  mb-64 lg:mb-0 relative z-10 clip-top-div bg-gray-100">
-      <div class="mb-8 mt-6 lg:mt-0">
-      <h1 class="text-6xl lg:text-4xl font-bold text-center ">Latest Blogs</h1>
+    <main id="blog_card" class=" flex flex-col items-center w-full pt-10 px-4   lg:mb-0 relative z-10  bg-[#0B161C]">
+
+      <div class="h-[90vh]  lg:hidden w-full flex justify-center bg-gradient-to-b from-[#0F4A99] to-[#197CFF] rounded-[3rem] overflow-hidden relative">
+        <div class="absolute bottom-0 w-full h-10/12">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/hub3.png" alt="Travel Animator " class="object-fill h-10/12 w-full rounded-[3rem] ">
+        </div>
+
+        <div class="w-full absolute bottom-8 flex justify-center items-center">
+          <button class="bg-white  text-black text-7xl font-medium py-8 rounded-full w-11/12 test-center  ">
+            Get the app
+          </button>
+        </div>
+
       </div>
-    
-      <div class="mb-8 px-52  ">
-      <p class="text-black opacity-30 text-center text-2xl lg:text-xl  ">Discover trending topics, app features, and expert insights curated just for you.</p>
+
+      <div class="flex flex-col items-center px- mt-16">
+        <h1 class="text-7xl lg:hidden font-bold text-center">Ready to begin <br>your cinematic Adventure</h1>
+        <h1 class="text-7xl hidden lg:flex lg:text-5xl font-bold text-center">Ready to begin your cinematic Adventure</h1>
+        <p class="text-4xl lg:text-2xl lg:px-32 text-center mt-14 opacity-60 ">
+          Join the community of travelers who've choosen Travel Animator to immortalise their adventures. Let's turn your travel memmories into cinematic gold
+        </p>
       </div>
-      
-
-      <!-- Blog Posts Grid -->
-<div class="grid grid-cols-1 lg:grid-cols-3 gap-16 lg:gap-6 w-full justify-items-center p-2 lg:p-0">
-    <?php
-    // Custom Query for Blog Posts
-    $blog_query = new WP_Query(array(
-        'post_type' => 'post', // Fetch only blog posts
-        'posts_per_page' => 6, // Limit the number of posts per page
-        'paged' => get_query_var('paged') ? get_query_var('paged') : 1, // Handle pagination
-    ));
-
-    if ($blog_query->have_posts()) :
-        while ($blog_query->have_posts()) : $blog_query->the_post(); ?>
-            <!-- Individual Blog Card -->
-            <div class="h-[55vh] w-full lg:w-11/12 lg:h-[70vh] bg-white shadow-lg rounded-[6rem] lg:rounded-[3rem]   overflow-hidden flex flex-col items-center pt-6 px-6 lg:pt-2.5 lg:px-2.5">
-                <!-- Featured Image -->
-                <div class="w-full h-3/4 overflow-hidden rounded-[6rem] lg:rounded-[3rem] flex ">
-                    <?php if (has_post_thumbnail()) : ?>
-                        <a href="<?php the_permalink(); ?>" class="block w-full h-full">
-                            <img src="<?php the_post_thumbnail_url('medium'); ?>" alt="<?php the_title(); ?>" class="h-full w-full object-fill rounded-[3rem]">
-                        </a>
-                    <?php endif; ?>
-                </div>
-
-                <!-- Card Content -->
-                <div class="p-4 mt-4 flex-grow flex flex-col justify-start gap-8 lg:gap-4">
-                    <!-- Post Category and Date -->
-                    <div class="text-lg text-gray-400 text-center">
-                        <p>
-                            <?php echo get_the_category_list(', '); ?>
-                        </p>
-                        <p>
-                            <?php echo get_the_date(); ?>
-                        </p>
-                    </div>
-
-                    <!-- Post Title -->
-                    <h2 class="text-5xl lg:text-2xl font-medium text-gray-800 mb-1.5 text-center">
-                        <a href="<?php the_permalink(); ?>" class="hover:text-blue-500">
-                            <?php the_title(); ?>
-                        </a>
-                    </h2>
-                </div>
-            </div>
-        <?php endwhile; ?>
-    <?php else : ?>
-        <!-- No Posts Found -->
-        <p class="text-center text-gray-600 col-span-3">No posts found.</p>
-    <?php endif;
-
-    // Reset Post Data
-    wp_reset_postdata();
-    ?>
-</div>
 
 
-      <!-- Reviews Section -->
-      <section id="reviews" class="container mx-auto py-36 mt-20 mb-[43rem] lg:mb-0 lg:py-12">
-  <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
-  <div class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-64">
-    <?php
-    $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => 8));
-    if ($reviews_query->have_posts()) :
-      while ($reviews_query->have_posts()) : $reviews_query->the_post(); ?>
-        <div class="bg-white shadow-lg rounded-[6rem] lg:rounded-[3rem]  p-6 text-center flex flex-col items-center w-full min-h-[30vh] max-h-[30vh] lg:min-h-[50vh] lg:max-h-[50vh] overflow-hidden">
-          <div class="flex justify-start items-center h-1/4  gap-12 lg:gap-6 w-full">
-            <?php if (has_post_thumbnail()) : ?>
-              <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-28 h-28 lg:w-20 lg:h-20  rounded-full lg:rounded-full object-contain">
-            <?php else : ?>
-              <div class="w-24 h-24 rounded-full bg-gray-200 mb-4"></div>
-            <?php endif; ?>
-            <h3 class="text-5xl lg:text-xl font-medium text-[#0B161C]"><?php the_title(); ?></h3>
+      <!-- Model Preview -->
+      <div class="w-full h-full flex flex-col py-4 px-16 items-center">
+        <div class="w-full flex flex-col justify-center items-center text-center mt-24">
+          <h1 class="text-7xl font-medium lg:hidden">Top models</h1>
+          <h1 class="text-2xl  font-medium  hidden lg:flex opacity-60">56 models</h1>
+          <h1 class="text-5xl font-medium  hidden lg:flex">Preview</h1>
+        </div>
+
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-0 px-4 py-16 h-full">
+          <!-- Image Set 1 -->
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Vintage Taxi</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxi.png" alt="Taxi Model" class="object-contain w-full h-full ">
           </div>
-          <div class="flex flex-wrap justify-center items-start h-3/4 overflow-hidden mt-6 p-8 lg:p-0">
-            <p class="text-[#757575] mt-2 text-3xl lg:text-lg line-clamp-5 text-start"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Classic Chevrolet</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxigrn.png" alt="Green Taxi Model" class="object-contain w-full h-full ">
+          </div>
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Truck</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/truck.png" alt="Truck Model" class="object-contain w-full h-full ">
+          </div>
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Motorhome</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/motoroad.png" alt="Moto Road Model" class="object-contain w-full h-full ">
+          </div>
+
+          <!-- Image Set 2 -->
+          <!-- <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Motorhome</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/motoroad.png" alt="Moto Road Model" class="object-contain w-full h-full ">
+          </div>
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Pickup</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/pickup.png" alt="Pickup Model" class="object-contain w-full h-full ">
+          </div>
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Vintage Taxi</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxi.png" alt="Taxi Model" class="object-contain w-full h-full ">
+          </div>
+          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Classic Chevrolet</h1>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxigrn.png" alt="Green Taxi Model" class="object-contain w-full h-full ">
+          </div> -->
+        </div>
+      </div>
+
+
+      <!-- insta posts -->
+      <div class="hidden w-full lg:flex flex-col items-center gap-12 my-10 px-8 ">
+
+        <h1 class="text-4xl font-medium">Travel Animator's Viral Favorites</h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
+          <?php
+          $insta_query = new WP_Query(array(
+            'post_type' => 'instagram_post',
+            'posts_per_page' => 4, // Show all posts
+            'order' => 'DESC', // Show latest posts first
+          ));
+
+          if ($insta_query->have_posts()) :
+            while ($insta_query->have_posts()) : $insta_query->the_post();
+              // Fetch custom field for profile picture
+              $profile_picture = get_field('profile_picture'); // ACF field for profile picture
+              $name = get_field('name'); // ACF field for name
+          ?>
+              <div class="bg-[#172228] w-full h-[635px]  flex flex-col items-center rounded-[32px] shadow-md ">
+                <!-- Header -->
+                <div class="w-full flex justify-between items-center mb-4 p-2">
+                  <div class="flex items-center gap-4">
+                    <!-- Profile Picture -->
+                    <?php if ($profile_picture): ?>
+                      <img src="<?php echo esc_url($profile_picture['url']); ?>" alt="Profile" class="w-12 h-12 rounded-full object-cover">
+                    <?php else: ?>
+                      <div class="w-16 h-16 rounded-full bg-gray-200"></div> <!-- Placeholder if no image -->
+                    <?php endif; ?>
+
+                    <!-- Profile Name and Post Title -->
+                    <div>
+                      <h3 class="text-white text-lg font-bold"><?php echo esc_html($name); ?></h3>
+                      <p class="text-gray-400 text-xl"><?php the_title(); ?></p>
+                    </div>
+                  </div>
+                  <span class="text-white text-xl font-bold">...</span>
+                </div>
+
+                <!-- Content Image -->
+                <div class="w-full h-3/4 mb-4">
+                  <?php if (has_post_thumbnail()) : ?>
+                    <img src="<?php the_post_thumbnail_url('large'); ?>" alt="<?php the_title(); ?>" class="w-full h-full object-cover">
+                  <?php endif; ?>
+                </div>
+
+                <!-- Footer -->
+                <div class="w-full flex flex-col items-start px-2 py-4">
+                  <div class="flex justify-center items-center">
+                    <img src="<?php echo get_template_directory_uri(); ?>/assets/instaicons.png" alt="Travel Animator QR Code" class="object-contain">
+                  </div>
+                  <p class="text-white text-sm">Liked by travel animator and others</p>
+                  <p class="text-white text-sm">Travel animator is awesome <span class="text-[#197BFF]">#travelanimator</span></p>
+                </div>
+              </div>
+            <?php endwhile;
+          else : ?>
+            <p class="text-white">No posts available.</p>
+          <?php endif;
+          wp_reset_postdata();
+          ?>
+        </div>
+
+      </div>
+
+
+      <!-- lg collage -->
+      <div class=" hidden lg:flex flex-col justify-center items-center w-full  gap-4 relative mt-24">
+
+        <div class="w-[1180px] h-[320px] flex bg-gradient-to-b from-[#4776B4] to-[#003478] rounded-[3rem] relative">
+          <div class="w-1/2 flex flex-col items-start justify-center text-5xl ml-10 font-medium">
+            <h1>High quality</h1>
+            <h1>video exports</h1>
+          </div>
+
+          <div class="w-1/2 flex justify-center items-end">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/hubtaxi.png" alt="Travel Animator Logo" class="object-cover rounded-[3rem]">
+          </div>
+
+          <div class="absolute -top-14 -left-10 z-10">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/earth_sticker.png" alt="Travel Animator Logo" class="object-cover ">
+        </div>
+
+        </div>
+
+        <div class="w-full h- flex justify-center gap-4 ">
+
+          <div class="w-[524px] h-[800px] flex flex-col  bg-gradient-to-b from-[#D4811A] to-[#E87F00] rounded-[3rem]">
+            <div class="text-6xl p-8 font-medium">
+              <h1>Indiana Jhones </h1>
+              <h1>inspired map & </h1>
+              <h1>more</h1>
+            </div>
+
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/indiana.png" alt="Travel Animator Logo" class="object-cover rounded-[3rem]">
+
+          </div>
+
+          <div class="h-[800px] w-[632px]flex flex-col   bg-[#D0A200] rounded-[3rem]">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/postcollage.png" alt="Travel Animator Logo" class="object-fill rounded-[3rem]">
+
+          </div>
+        </div>
+
+
+        
+
+        <div class="absolute -bottom-28 right-0 z-10">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/logo_sticker.svg" alt="Travel Animator Logo" class="object-contain ">
+        </div>
+
+      </div>
+
+
+
+      <!--sm collage  -->
+
+      <div class="lg:hidden flex flex-col w-full h-full items-center justify-center mb-[200px] gap-8">
+        <div class="h-[500px] w-[900px] bg-gradient-to-b from-[#0F4A99] to-[#197CFF] flex justify-end rounded-[3rem]  relative">
+          <div class="w-full h-full justify-start py-20 px-12 text-5xl items-center font-medium ">
+            <h1>
+              High quality<br>
+              video exports
+            </h1>
+
+          </div>
+          <div class="w-full h-full absolute bottom-0 right-0 overflow-hidden rounded-[3rem]">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/Group39892.png" alt="Travel Animator Logo" class="object-fill h-[500px] w-[900px] rounded-[3rem] ">
+          </div>
+
+          <div class="absolute -top-20 -left-10">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/logo_sticker.svg" alt="Travel Animator Logo" class="object-contain h-[180px] w-[140px] ">
+          </div>
+        </div>
+
+        <div class="h-[800px] w-[900px] bg-gradient-to-b from-[#F5A543] to-[#FF8C00] flex flex-col items-center  rounded-[3rem] overflow-hidden relative">
+          <div class="w-full h-1/4 text-5xl px-20 py-20 font-medium ">
+            <h1>
+              Indiana Jhones
+              inspired <br> map &
+              more
+            </h1>
+          </div>
+
+
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/Group39893.png" alt="Travel Animator Logo" class="object-fill h-[800px] w-[900px] rounded-[3rem]">
+
+        </div>
+
+
+        <div class="h-[930px] w-[900px] bg-gradient-to-b from-[#F5A543] to-[#FF8C00] flex flex-col items-center justify-center  rounded-[3rem]  relative py-4  ">
+
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/Group55.png" alt="Travel Animator Logo" class="object-cover h-full w-full  ">
+          <div class="w-full h-[1/4] text-5xl px-20  font-medium flex justify-center ">
+            <h1>
+              Share and Inspire !
+            </h1>
+          </div>
+
+          <div class="absolute -bottom-20 right-0">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/vector57.png" alt="Travel Animator Logo" class="object-contain h-[180px] w-[140px] ">
+  
+          </div>
+        </div>
+
+      </div>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+
+
+
+  <!-- Reviews Section lg -->
+  <section id="reviews" class="hidden lg:flex flex-col container mx-auto py-36 mt-20 mb-[43rem] lg:mb-0 ">
+    <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
+    <div class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-64">
+      <?php
+      $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => 8));
+      if ($reviews_query->have_posts()) :
+        while ($reviews_query->have_posts()) : $reviews_query->the_post(); ?>
+          <div class="bg-white bg-opacity-5 shadow-lg rounded-[6rem] lg:rounded-[3rem]  p-6 text-center flex flex-col items-center w-full min-h-[30vh] max-h-[30vh] lg:min-h-[50vh] lg:max-h-[50vh] overflow-hidden">
+            <div class="flex justify-start items-center h-1/4  gap-12 lg:gap-6 w-full">
+              <?php if (has_post_thumbnail()) : ?>
+                <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-28 h-28 lg:w-20 lg:h-20  rounded-full lg:rounded-full object-contain">
+              <?php else : ?>
+                <div class="w-24 h-24 rounded-full bg-gray-200 mb-4"></div>
+              <?php endif; ?>
+              <h3 class="text-5xl lg:text-xl font-medium text-white"><?php the_title(); ?></h3>
+            </div>
+            <div class="flex flex-wrap justify-center items-start h-3/4 overflow-hidden mt-6 p-8 lg:p-0">
+              <p class="text-[#757575]  text-3xl lg:text-lg  text-start"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
+            </div>
+          </div>
+        <?php endwhile;
+      else : ?>
+        <p class="text-center col-span-3 text-gray-500">No reviews available at the moment.</p>
+      <?php endif;
+      wp_reset_postdata(); ?>
+    </div>
+  </section>
+
+
+  <!-- review sm -->
+<section id="reviews" class=" lg:hidden container mx-auto pt-36 mt-20 mb-24 lg:mb-0 lg:py-12">
+  <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
+  <div id="reviews-container" class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-24">
+    <?php
+    $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => -1)); // Get all reviews
+    if ($reviews_query->have_posts()) :
+      $count = 0;
+      while ($reviews_query->have_posts()) : $reviews_query->the_post();
+        $count++;
+        ?>
+        <div class="review-card min-h-[30vh] max-h-[30vh] bg-white bg-opacity-5 shadow-lg rounded-[4rem] flex flex-col w-full   <?php echo ($count > 3) ? 'hidden' : ''; ?>">
+          <!-- Head -->
+          <div class="flex h-1/4 w-full gap-8 items-center px-8 ">
+            <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-28 h-28 rounded-full object-contain">
+            <h3 class="text-5xl font-medium text-white"><?php the_title(); ?></h3>
+          </div>
+
+          <!-- Content -->
+          <div class="w-full  px-8  pt-4">
+            <p class="text-[#757575] text-3xl line-clamp-[10]"><?php echo wp_trim_words(get_the_content(), 80, '...'); ?></p>
           </div>
         </div>
       <?php endwhile;
     else : ?>
-      <p class="text-center col-span-3 text-gray-500">No reviews available at the moment.</p>
+      <p class="text-center col-span-3 text-white">No reviews available at the moment.</p>
     <?php endif;
     wp_reset_postdata(); ?>
+  </div>
+  <div class="flex justify-center mb-32">
+    <button id="load-more-reviews" class="bg-white text-black shadow-lg px-20 py-6 rounded-full text-3xl ">View More</button>
   </div>
 </section>
 
 
-    </main>
+
+
+  </main>
 
 
 
 
-    <!-- newsletter -->
-
-    <div class="lg:hidden flex flex-col-reverse lg:flex-row lg:items-center  h-[70vh] w-full lg:w-3/4  bottom-[60rem]    bg-gradient-to-br from-[#0080FF] to-[#00AEFF]  text-white rounded-[3rem] absolute z-30   ">
-
-    <!-- image -->
-    <div class="w-full lg:w-1/2 overflow-hidden rounded-[3rem] absolute z-20">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/newsletter.png" alt="Travel Animator Newsletter" class="lg:hidden object-fill lg:object-contain">
-    </div>
-
-    <!-- text -->
-    
-    <div class="h-full flex flex-col  items-start justify-start  px-20 py-32">
-      <h1 class="text-8xl  font-bold lg:hidden">Subscribe to </h1>
-      <h1 class="text-5xl  font-bold hidden lg:flex">Subscribe to our </h1>
-      <h1 class="text-8xl  font-bold lg:hidden">our newsletter</h1>
-      <h1 class="text-5xl  font-bold hidden lg:flex">our newsletter</h1>
-      <p class="opacity-50 my-4 w-full text-3xl lg:text-xl lg:w-3/4">
-      Want to get special offers before they ran out? Subscribe to our email to get exclusive discounts and new features
-      </p>
-      
-      <div class="flex flex-col lg:flex-row mt-6 w-full  gap-8 lg:gap-2 z-30">
-        <input
-          type="email"
-          placeholder="Enter your email"
-          class="w-full lg:w-6/12 text-3xl px-8 py-10 lg:px-4 lg:py-2  lg:text-xl bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
-        /> 
-
-        <button
-          class=" bg-white text-3xl lg:text-xl py-10 px-8 lg:px-4 lg:py-2  text-[#0080FF] font-bold   rounded-full hover:bg-gray-200 transition-all"
-        >
-          Subscribe
-        </button>
-       
-      </div>
-    </div>
-    </div>
-
-    
-
-     <!-- newsletter lg-->
-
-     <div class="hidden lg:flex flex-col-reverse lg:flex-row lg:items-center  w-full lg:w-3/4  bottom-[55rem]    bg-gradient-to-br from-[#0080FF] to-[#00AEFF]  text-white rounded-[3rem] absolute z-30   ">
-
-<!-- image -->
-<div class="w-full lg:w-1/2 overflow-hidden rounded-[3rem]">
-<img src="<?php echo get_template_directory_uri(); ?>/assets/newsletter-lg.png" alt="Travel Animator Newsletter" class="hidden lg:flex object-fill lg:object-contain">
-</div>
-
-<!-- text -->
-
-<div class="h-full flex flex-col  items-start justify-center lg:justify-start   px-20 py-10 lg:px-0 lg:py-0">
-  <h1 class="text-8xl  font-bold lg:hidden">Subscribe to </h1>
-  <h1 class="text-5xl  font-bold hidden lg:flex">Subscribe to our </h1>
-  <h1 class="text-8xl  font-bold lg:hidden">our newsletter</h1>
-  <h1 class="text-5xl  font-bold hidden lg:flex">our newsletter</h1>
-  <p class="opacity-50 my-4 w-full text-3xl lg:text-xl lg:w-3/4">
-  Want to get special offers before they ran out? Subscribe to our email to get exclusive discounts and new features
-  </p>
-  
-  <div class="flex flex-col lg:flex-row mt-6 w-full  gap-8 lg:gap-2">
-    <input
-      type="email"
-      placeholder="Enter your email"
-      class="w-full lg:w-6/12 text-3xl px-8 py-10 lg:px-4 lg:py-2  lg:text-xl bg-black bg-opacity-10 text-white rounded-full focus:outline-none"
-    /> 
-
-    <button
-      class=" bg-white text-3xl lg:text-xl py-10 px-8 lg:px-4 lg:py-2  text-[#0080FF] font-bold   rounded-full hover:bg-gray-200 transition-all"
-    >
-      Subscribe
-    </button>
-   
-  </div>
-</div>
-</div>
 
 
 
- <!-- Above Footer -->
- <div class="relative w-full flex bg-[#0B0E1C] justify-center items-center m-0 overflow-hidden  pt-[10rem] pb-[20rem] z-0 lg:-top-14">
-    <!-- Blurred Circle -->
-    <div class="absolute w-[40vh] h-[45vh] bg-gradient-to-br from-[#0080FF] to-[#00AEFF] opacity-20 rounded-full blur-3xl"></div>
-
-    <!-- Main Content -->
-    <div class="z-10 flex flex-col justify-center items-center w-full h-full text-7xl text-white font-black gap-4 py-24">
-      <h1>JOIN</h1>
-      <h1>THE FUN</h1>
-
-      <!-- QR Code and Text -->
-      <div class="flex justify-start items-center bg-white rounded-3xl bg-opacity-5  border-2 border-gray-600  gap-4 lg:pt-22">
-        <!-- QR Code -->
-        <div class="hidden lg:flex w-1/2  items-center justify-center h-full">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/qrcode.png" alt="Travel Animator QR Code" class="object-contain">
-        </div>
-
-        <!-- Text -->
-        <div class="hidden lg:flex  w-1/2  justify-start items-center text-lg font-normal h-full opacity-50">
-          <p>
-            Download <br> the app now
-          </p>
-        </div>
-
-        
-      </div>
-
-  
-
-      <!-- playstore -->
-
-      <div class="flex flex-col items-center justify-center gap-4">
-        
-      <button
-          class="lg:hidden flex gap-4 justify-center items-center bg-white text-3xl lg:text-xl py-10 px-16    text-black font-bold   rounded-3xl hover:bg-gray-200 transition-all"
-        >
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/playstore.png" alt="Travel Animator QR Code" class="object-contain w-10 h-10">
-        Get The App
-        </button>
-       
-
-
-        <!-- app store -->
-     
-        <button
-          class="lg:hidden flex justify-center items-center gap-4 bg-white text-3xl lg:text-xl py-10 px-16   text-black font-bold   rounded-3xl hover:bg-gray-200 transition-all"
-        >
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/appstore.png" alt="Travel Animator QR Code" class="object-contain w-10 h-10">
-        Get The App
-    </button>
-      </div>
-
-    </div>
-
-    <!-- Plane Images -->
-     <div class="absolute -bottom-28  h-full w-full  lg:-bottom-5 z-30">
-     <img src="<?php echo get_template_directory_uri(); ?>/assets/planes.png" alt="Plane 1"
-     class="w-full h-wull object-contain" />
-     </div>
-    
-  
-  </div>
 
 
 
@@ -268,6 +356,21 @@
   </div>
 
 
-    <?php get_footer(); // WordPress footer hook for adding scripts ?>
-  </body>
+  <?php get_footer('black'); // WordPress footer hook for adding scripts 
+  ?>
+</body>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const loadMoreButton = document.getElementById('load-more-reviews');
+    const hiddenCards = document.querySelectorAll('.review-card.hidden');
+
+    loadMoreButton.addEventListener('click', function() {
+      hiddenCards.forEach(card => {
+        card.classList.remove('hidden'); // Show all hidden cards
+      });
+      loadMoreButton.style.display = 'none'; // Hide the Load More button after all cards are shown
+    });
+  });
+</script>
+
 </html>

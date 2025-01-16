@@ -155,7 +155,7 @@
 <div class=" hidden lg:flex flex-col justify-center items-center w-10/12  gap-6 relative mt-24">
 
 <div class="w-full h- flex bg-gradient-to-b from-[#4776B4] to-[#003478] rounded-[3rem]">
-    <div class="w-1/2 flex flex-col items-start justify-center text-5xl ml-6">
+    <div class="w-1/2 flex flex-col items-start justify-center text-5xl ml-8 px-4">
     <h1>High quality</h1>
     <h1>video exports</h1>
     </div>
@@ -310,7 +310,7 @@
             <h3 class="text-5xl lg:text-xl font-medium text-white"><?php the_title(); ?></h3>
           </div>
           <div class="flex flex-wrap justify-center items-start h-3/4 overflow-hidden mt-6 p-8 lg:p-0">
-            <p class="text-[#757575] mt-2 text-3xl lg:text-lg line-clamp-5 text-start"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
+            <p class="text-[#757575] mt-2 text-3xl lg:text-lg  text-start"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
           </div>
         </div>
       <?php endwhile;
