@@ -5,10 +5,10 @@
 ?>
 
 <!-- Navbar -->
-<div id="header" class=" bg-transparent lg:h-[772px] flex flex-col  lg:bg-gradient-to-b from-[#0F4A99] to-[#197CFF] text-white mt-4 mx-4  rounded-[2rem] relative overflow-hidden">
+<div id="header" class=" bg-transparent lg:h-[735px] flex flex-col  lg:bg-gradient-to-b from-[#0F4A99] to-[#197CFF] text-white mt-4 mx-4  rounded-[2rem] relative overflow-hidden">
   <div class="w-full flex justify-between items-center px-6 py-4 z-10 overflow-hidden">
     <!-- Left Section -->
-    <a href="<?php echo home_url(); ?>" class="w-1/2 flex items-center gap-4 lg:gap-2 ">
+    <a href="<?php echo home_url(); ?>" class="w-1/2 flex items-center gap-0 lg:gap-1 ">
     <img src="<?php echo get_template_directory_uri(); ?>/assets/logo.png" alt="Travel Animator Logo" class="h-20 w-20 lg:h-12 lg:w-12 object-contain">
     <h1 class="text-4xl lg:text-2xl font-bold tracking-widest">Travel Animator</h1>
 </a>
@@ -20,7 +20,7 @@
       <a href="mailto:connect@lascade.com">Be Our Partner</a>
 
       <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form">Be An Influencer</a>
-      <button class="getAppButton bg-[#6D93C657] bg-opacity-35 shadow-md rounded-3xl px-2.5 py-1.5 text-center">
+      <button class="getAppButton bg-[#6D93C657] bg-opacity-35 shadow-md rounded-3xl px-4 py-1.5 text-center">
 Get the app
       </button>
     </div>
@@ -72,7 +72,7 @@ Get the app
 </div>
 
   <!-- Bg image-->
-  <div class="hidden lg:flex w-full h-[772] flex-col items-center justify-center absolute bottom-0 rounded-[2rem] overflow-hidden z-0 ">
+  <div class="hidden lg:flex w-full h-[735] flex-col items-center justify-center absolute bottom-0 rounded-[2rem] overflow-hidden z-0 ">
   <img src="<?php echo get_template_directory_uri(); ?>/assets/heroelement.svg" alt="hero image" class="w-full h-full object-cover object-center">
   </div>
 
@@ -84,23 +84,26 @@ Get the app
   </div>
 
   <div class="hidden  lg:flex  absolute bottom-56 w-full justify-center items-center"> 
-    <button class="py-5 px-16 bg-white shadow-lg rounded-full flex getAppButton text-[#197BFF] text-xl  font-bold      text-center ">
+    <button class="py-5 px-16 bg-white shadow-lg rounded-full flex getAppButton text-[#197BFF] text-xl  font-bold  gap-2  mt-8  text-center ">
     
-      Create video now 
+      Get the app <img src="<?php echo get_template_directory_uri(); ?>/assets/downarrow.png" alt="Travel Animator " class="object-contain -rotate-90  w-8 h-8 rounded-[3rem] ">
+
     
     </div>
-    
-  </div>
 
-  <div class="hidden lg:flex absolute -bottom-28 left-6 ">
+    <div class="hidden lg:flex absolute bottom-0 mb-2 left-6 z-20 ">
     <button class="getAppButton bg-[#6D93C657] bg-opacity-35 px-4 py-2  text-[#197BFF] rounded-l-3xl">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/apple.png" alt="hub banner" class="w-full h-full object-cover object-center">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/apple.png" alt="hub banner" class="w-8 h-8 object-cover object-center">
     </button>
 
     <button class="getAppButton bg-[#6D93C657] bg-opacity-35 px-4 py-2  text-[#197BFF] rounded-r-3xl">
-    <img src="<?php echo get_template_directory_uri(); ?>/assets/android.png" alt="hub banner" class="w-full h-full object-cover object-center">
+    <img src="<?php echo get_template_directory_uri(); ?>/assets/android.png" alt="hub banner" class="w-8 h-8 object-cover object-center">
     </button>
   </div>
+    
+  </div>
+
+  
 
 
   
@@ -129,15 +132,34 @@ Get the app
 
   document.querySelectorAll(".getAppButton").forEach(button => {
     button.addEventListener("click", function () {
-      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
 
-      if (/android/i.test(userAgent)) {
-        // Redirect to Google Play Store
-        window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
-      } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
-        // Redirect to Apple App Store
-        window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
-      }
+        // Check for iOS devices (iPhone, iPad, iPod)
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Mac devices
+        else if (/Macintosh|MacIntel|MacPPC|Mac68K/.test(userAgent)) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Android devices
+        else if (/android/i.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Check for Windows and Linux users
+        else if (/Win32|Win64|Windows|Linux/.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Default fallback
+        else {
+            // Redirect to a general page if the OS is not identified
+            window.location.href = "https://www.travelanimator.com/get-the-app"; // Replace with your fallback URL
+        }
     });
-  });
+});
+
 </script>

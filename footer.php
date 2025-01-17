@@ -96,8 +96,24 @@
 
         
             
-           <div class="absolute lg:bottom-2 lg:left-3 text-[#4384D8] ">
-            <p>© Travel Animator - 2023</p>
+           <div class="absolute  hidden lg:flex lg:bottom-2 lg:left-3 text-[#4384D8] ">
+            <p>© Travel Animator - 2025</p>
+           </div>
+
+           <div class="absolute  hidden lg:flex lg:bottom-2 lg:right-8 text-[#4384D8] gap-4 ">
+           <a href="https://www.instagram.com/travelanimator.app?igsh=MW0wZ2c3M2IxOGltbw=="> 
+           <button>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/instaicon.png" alt="instaicon" class=" object-contain w-6 h-6">
+
+            </button>
+            </a>
+            
+            <a href="https://m.facebook.com/@travelanimator/?wtsid=rdr_0B1cdx4t9bMcNNZbW&hr=1">
+            <button>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/fbicon.png" alt="fbicon" class=" object-contain w-6 h-6">
+
+            </button>
+            </a>
            </div>
 
         </div>

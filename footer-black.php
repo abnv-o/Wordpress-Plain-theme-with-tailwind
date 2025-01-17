@@ -20,32 +20,32 @@
 
         <!-- buttons for pages -->
 
-        <div class="w- flex flex-col  lg:flex-row items-center justify-center absolute bottom-1 gap-1 z-30  ">
-        <div class="lg:flex gap-6">
+        <div class="w- flex flex-col  lg:flex-row items-center justify-center absolute bottom-1 gap-1 z-40  ">
+        <div class="lg:flex gap-6 z-40">
   <a href="/privacy-policy" >
-    <button class="bg-black text-white bg-opacity-35 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+    <button class="bg-black  text-white bg-opacity-30  text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       Privacy Policy
     </button>
   </a>
   <a href="/terms-of-service" >
-    <button class="bg-black text-white bg-opacity-35 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+    <button class="bg-black text-white bg-opacity-30  text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       Terms Of Service
     </button>
   </a>
   <a href="/cookie-policy" >
-    <button class="bg-black text-white bg-opacity-35 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+    <button class="bg-black  text-white bg-opacity-30  text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       Cookie Policy
     </button>
   </a>
 </div>
 
 <div>
-  <p class="text-black lg:hidden">© Travel Animator - 2023</p>
+  <p class="text-black  lg:hidden">© Travel Animator - 2025</p>
 </div>
             
            
 <div class="w-[1440px] absolute px-6 hidden lg:flex">
-        <p class=" text-[#787878]">© Travel Animator - 2023</p>
+        <p class=" text-[#787878]">© Travel Animator - 2025</p>
         </div>
         </div>
 

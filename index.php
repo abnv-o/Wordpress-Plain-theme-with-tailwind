@@ -11,6 +11,9 @@
       clip-path: ellipse(250% 100% at 50% 0%);
     }
   </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/1.6.5/flowbite.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
   <?php get_header('home'); ?>
 </head>
 
@@ -21,23 +24,32 @@
     <!-- Main Content -->
     <main id="blog_card" class=" flex flex-col items-center w-full pt-10 px-4   lg:mb-0 relative z-10  bg-[#0B161C]">
 
-      <div class="h-[90vh]  lg:hidden w-full flex justify-center bg-gradient-to-b from-[#0F4A99] to-[#197CFF] rounded-[3rem] overflow-hidden relative">
+      <div class="h-[80vh]  lg:hidden w-full flex justify-center bg-gradient-to-b from-[#0F4A99] to-[#197CFF] rounded-[3rem] overflow-hidden relative">
         <div class="absolute bottom-0 w-full h-10/12">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/hub3.png" alt="Travel Animator " class="object-fill h-10/12 w-full rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/heroelementsm.png" alt="Travel Animator " class="object-fill  w-full rounded-[3rem] ">
         </div>
 
+        <div class="w-full h-full  flex flex-col items-center justify-center z-20 text-8xl font-bold absolute ">
+    <h1>Travel</h1>
+    <h1 class=" " style="  color: transparent; -webkit-text-stroke: 1px white; text-stroke: 1px white; ">Animate</h1>
+    <h1>Inspire!</h1>
+
+  </div>
+
+
+
         <div class="w-full absolute bottom-8 flex justify-center items-center">
-          <button class="bg-white getAppButton  text-black text-7xl font-medium py-8 rounded-full w-11/12 test-center  ">
-            Get the app
+          <button class="bg-white getAppButton  text-black text-[55px] font-semibold py-8 rounded-full w-11/12 test-center  ">
+            Get the app           
           </button>
         </div>
 
       </div>
 
-      <div class="flex flex-col items-center px- mt-16">
+      <div class="flex flex-col items-center px- mt-28">
         <h1 class="text-7xl lg:hidden font-bold text-center">Ready to begin <br>your cinematic Adventure</h1>
         <h1 class="text-7xl hidden lg:flex lg:text-5xl font-bold text-center">Ready to begin your cinematic Adventure</h1>
-        <p class="text-4xl lg:text-2xl lg:px-32 text-center mt-14 opacity-60 ">
+        <p class="text-4xl lg:text-2xl lg:px-32 text-center mt-14 opacity-60 px-5 ">
           Join the community of travelers who've choosen Travel Animator to immortalise their adventures. Let's turn your travel memmories into cinematic gold
         </p>
       </div>
@@ -47,49 +59,284 @@
       <div class="w-full h-full flex flex-col py-4 px-16 items-center">
         <div class="w-full flex flex-col justify-center items-center text-center mt-24">
           <h1 class="text-7xl font-medium lg:hidden">Top models</h1>
-          <h1 class="text-2xl  font-medium  hidden lg:flex opacity-60">56 models</h1>
+          <h1 class="text-2xl  font-medium  hidden lg:flex opacity-60">40+ models</h1>
           <h1 class="text-5xl font-medium  hidden lg:flex">Preview</h1>
         </div>
 
 
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-0 px-4 py-16 h-full">
-          <!-- Image Set 1 -->
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Vintage Taxi</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxi.png" alt="Taxi Model" class="object-contain w-full h-full ">
-          </div>
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Classic Chevrolet</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxigrn.png" alt="Green Taxi Model" class="object-contain w-full h-full ">
-          </div>
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Truck</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/truck.png" alt="Truck Model" class="object-contain w-full h-full ">
-          </div>
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
+        <div class="lg:hidden grid grid-cols-2 gap-4 " id="image-grid">
+    <?php
+    // Define the images array
+    $images = [
+        ["src" => "3d/18.png", "alt" => "carsports"],
+        ["src" => "3d/5.png", "alt" => "bike"],
+        ["src" => "3d/6.png", "alt" => "caravan"],
+        ["src" => "3d/35.png", "alt" => "container"],
+        ["src" => "3d/34.png", "alt" => "cruisship"],
+        ["src" => "3d/26.png", "alt" => "horse"],
+        ["src" => "3d/24.png", "alt" => "ksrtc"],
+        ["src" => "3d/3.png", "alt" => "metro"],
+        ["src" => "3d/9.png", "alt" => "carsports"],
+        ["src" => "3d/22.png", "alt" => "bike"],
+        ["src" => "3d/17.png", "alt" => "caravan"],
+        ["src" => "3d/16.png", "alt" => "container"],
+        ["src" => "3d/31.png", "alt" => "cruisship"],
+        ["src" => "3d/33.png", "alt" => "horse"],
+        ["src" => "3d/25.png", "alt" => "ksrtc"],
+        ["src" => "3d/37.png", "alt" => "metro"],
+        ["src" => "3d/38.png", "alt" => "carsports"],
+        ["src" => "3d/36.png", "alt" => "bike"],
+        ["src" => "3d/42.png", "alt" => "caravan"],
+        ["src" => "3d/39.png", "alt" => "container"],
+        ["src" => "3d/2.png", "alt" => "cruisship"],
+        ["src" => "3d/20.png", "alt" => "horse"],
+        ["src" => "3d/13.png", "alt" => "ksrtc"],
+        ["src" => "3d/11.png", "alt" => "metro"],
+        ["src" => "3d/12.png", "alt" => "carsports"],
+        ["src" => "3d/10.png", "alt" => "bike"],
+        ["src" => "3d/32.png", "alt" => "caravan"],
+        ["src" => "3d/8.png", "alt" => "container"],
+        ["src" => "3d/30.png", "alt" => "cruisship"],
+        ["src" => "3d/28.png", "alt" => "horse"],
+        ["src" => "3d/27.png", "alt" => "ksrtc"],
+        ["src" => "3d/4.png", "alt" => "metro"],
+        ["src" => "3d/41.png", "alt" => "metro"],
+        ["src" => "3d/21.png", "alt" => "metro"],
+        ["src" => "3d/7.png", "alt" => "metro"],
+        ["src" => "3d/15.png", "alt" => "metro"],
+    ];
 
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Motorhome</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/motoroad.png" alt="Moto Road Model" class="object-contain w-full h-full ">
+    // Loop through each image and render the HTML
+    foreach ($images as $index => $image) {
+        $rowIndex = floor($index / 2); // Calculate the row index
+        echo '<div class="flex flex-col items-center row-item" data-row="' . $rowIndex . '" style="display: ' . ($rowIndex < 4 ? 'block' : 'none') . ';">
+                <img src="' . get_template_directory_uri() . '/assets/' . $image["src"] . '" alt="' . $image["alt"] . '" class="object-cover rounded-[3rem]">
+              </div>';
+    }
+    ?>
+</div>
+
+<div class=" lg:hidden flex justify-center mt-8 mb-24">
+    <button id="load-more" class=" bg-opacity-30 shadow-lg shadow-white border border-opacity-50 text-[#d9d9d9] text-5xl py-8 px-20 rounded-full">
+        View more
+    </button>
+</div>
+
+
+        
+
+<div id="controls-carousel" class="relative w-full hidden lg:block  " data-carousel="static">
+    <!-- Carousel wrapper -->
+    <div class="relative  overflow-hidden rounded-lg h-[700px]">
+         <!-- Item 1 -->
+        <div class="hidden  duration-700 ease-in-out" data-carousel-item="active">
+          <div class="grid grid-cols-4">
+            <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/18.png" alt="carsports " class="object-cover  rounded-[3rem] ">
           </div>
 
-          <!-- Image Set 2 -->
-          <!-- <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Motorhome</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/motoroad.png" alt="Moto Road Model" class="object-contain w-full h-full ">
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/5.png" alt="bike " class="object-cover  rounded-[3rem] ">
           </div>
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Pickup</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/pickup.png" alt="Pickup Model" class="object-contain w-full h-full ">
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/6.png" alt="caravan " class="object-cover  rounded-[3rem] ">
           </div>
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Vintage Taxi</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxi.png" alt="Taxi Model" class="object-contain w-full h-full ">
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/35.png" alt="Tcontainer " class="object-cover  rounded-[3rem] ">
           </div>
-          <div class="w-full h-full lg:h-[285px] lg:w-[255px]">
-            <h1 class="text-[##D9D9D9C2] opacity-35 text-center text-2xl">Classic Chevrolet</h1>
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/taxigrn.png" alt="Green Taxi Model" class="object-contain w-full h-full ">
-          </div> -->
+          
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/34.png" alt="cruisship " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/26.png" alt="horse " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/24.png" alt="ksrtc " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/3.png" alt="Metro " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          </div>
+
         </div>
+        <!-- Item 2 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item="">
+        <div class="grid grid-cols-4">
+            <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/9.png" alt="pickup " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/22.png" alt="pickup2 " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/17.png" alt="pickupred " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/16.png" alt="plane2 " class="object-cover  rounded-[3rem] ">
+          </div>
+          
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/31.png" alt="run " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/33.png" alt="sailboat " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/25.png" alt="sailship " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/37.png" alt="Tship " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item="">
+        <div class="grid grid-cols-4">
+            <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/38.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/36.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/42.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/39.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+          
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/2.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/20.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/13.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/11.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-700 ease-in-out" data-carousel-item="">
+        <div class="grid grid-cols-4">
+            <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/12.png" alt="tanker " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/10.png" alt="train" class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/32.png" alt="truck2 " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/8.png" alt="van " class="object-cover  rounded-[3rem] ">
+          </div>
+          
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/30.png" alt="vespa " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/28.png" alt="bike2 " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/29.png" alt="carmini " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          <div class="flex flex-col items-center">
+            
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/27.png" alt="vanyellow " class="object-cover  rounded-[3rem] ">
+          </div>
+
+          </div>
+        </div>
+        
+    </div>
+    <!-- Slider controls -->
+    <button type="button" class="hidden lg:flex absolute top-0 start-0 z-30  items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/>
+            </svg>
+            <span class="sr-only">Previous</span>
+        </span>
+    </button>
+    <button type="button" class="hidden lg:flex absolute top-0 end-0 z-30  items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-4 h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+            </svg>
+            <span class="sr-only">Next</span>
+        </span>
+    </button>
+</div>
+
+
+
+
+        
+
+
+
       </div>
 
 
@@ -216,7 +463,7 @@
 
           </div>
           <div class="w-full h-full absolute bottom-0 right-0 overflow-hidden rounded-[3rem]">
-            <img src="<?php echo get_template_directory_uri(); ?>/assets/tile1.png" alt="tile blue car" class="object-fill h-[500px] w-[900px] rounded-[3rem] ">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/tile1sm.png" alt="tile blue car" class="object-cover h-[500px] w-[900px] rounded-[3rem] ">
           </div>
 
           <div class="absolute -top-24 -left-12">
@@ -224,8 +471,8 @@
           </div>
         </div>
 
-        <div class="h-[800px] w-[900px] bg-gradient-to-b from-[#F5A543] to-[#FF8C00] flex flex-col items-center  rounded-[3rem] overflow-hidden relative">
-          <div class="w-full h-1/4 text-5xl px-20 py-20 font-semibold  ">
+        <div class="h-[800px] w-[900px] bg-gradient-to-b from-[#F5A543] to-[#FF8C00] flex flex-col items-center  rounded-[4rem] overflow-hidden relative">
+          <div class="w-full h-1/4 text-5xl px-20 py-20 font-semibold z-20 ">
             <h1>
               Indiana Jhones
               inspired <br> map &
@@ -233,15 +480,16 @@
             </h1>
           </div>
 
-
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/tile2.png" alt="Travel Animator Logo" class="object-fill h-[800px] w-[900px] rounded-[3rem]">
+          <div class="absolute top-0">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/tile2sm.png" alt="Travel Animator Logo" class="object-fill  ">
+          </div>
 
         </div>
 
 
         <div class="h-[930px] w-[900px] bg-[#FDCF2F] flex flex-col items-center justify-center  rounded-[3rem]  relative py-4  ">
 
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/tile3.png" alt="Travel Animator Logo" class="object-cover h-full w-full  ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/tile3sm.png" alt="Travel Animator Logo" class="object-cover h-full w-full  ">
           <div class="w-full h-[1/4] text-5xl px-20  font-semibold flex justify-center ">
             <h1>
               Share and Inspire !
@@ -288,7 +536,7 @@
               <h3 class="text-5xl lg:text-xl font-medium text-white"><?php the_title(); ?></h3>
             </div>
             <div class="flex flex-wrap justify-center items-start h-3/4 overflow-hidden mt-6 p-8 lg:p-0">
-              <p class="text-[#757575]  text-3xl lg:text-lg  text-start"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
+              <p class="text-[#757575]  text-3xl lg:text-lg  text-start line-clamp-[8]"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
             </div>
           </div>
         <?php endwhile;
@@ -313,7 +561,7 @@
       ?>
           <div class="review-card min-h-[30vh] max-h-[30vh] bg-white bg-opacity-5 shadow-lg rounded-[4rem] flex flex-col w-full   <?php echo ($count > 3) ? 'hidden' : ''; ?>">
             <!-- Head -->
-            <div class="flex h-1/4 w-full gap-8 items-center px-8 ">
+            <div class="flex h-1/4 w-full gap-8 items-center px-8 pt-2 ">
               <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-28 h-28 rounded-full object-contain">
               <h3 class="text-5xl font-medium text-white"><?php the_title(); ?></h3>
             </div>
@@ -329,8 +577,9 @@
       <?php endif;
       wp_reset_postdata(); ?>
     </div>
-    <div class="flex justify-center mb-32">
-      <button id="load-more-reviews" class="bg-white text-black shadow-lg px-20 py-6 rounded-full text-3xl ">View More</button>
+    <div class="flex justify-center mb-32 w-full">
+      <button id="load-more-reviews" class="flex justify-between items-center gap-8 bg-opacity-30 border border-opacity-50 text-[#d9d9d9] shadow-lg px-20 py-6 rounded-full text-3xl "> View More <img src="<?php echo get_template_directory_uri(); ?>/assets/arrowwhite.png" alt="Travel Animator " class="object-contain  w-8 h-8 rounded-[3rem] ">
+      </button>
     </div>
   </section>
 
@@ -371,17 +620,61 @@
 
   document.querySelectorAll(".getAppButton").forEach(button => {
     button.addEventListener("click", function () {
-      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
 
-      if (/android/i.test(userAgent)) {
-        // Redirect to Google Play Store
-        window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
-      } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
-        // Redirect to Apple App Store
-        window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
-      }
+        // Check for iOS devices (iPhone, iPad, iPod)
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Mac devices
+        else if (/Macintosh|MacIntel|MacPPC|Mac68K/.test(userAgent)) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Android devices
+        else if (/android/i.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Check for Windows and Linux users
+        else if (/Win32|Win64|Windows|Linux/.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Default fallback
+        else {
+            // Redirect to a general page if the OS is not identified
+            window.location.href = "https://www.travelanimator.com/get-the-app"; // Replace with your fallback URL
+        }
     });
-  });
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+        const loadMoreButton = document.getElementById("load-more");
+        const rows = document.querySelectorAll(".row-item");
+        const rowsPerClick = 4; // Number of rows to display on each button click
+        let currentRow = 4; // Initial visible rows count
+
+        loadMoreButton.addEventListener("click", function () {
+            let rowsDisplayed = 0;
+
+            rows.forEach((row) => {
+                const rowIndex = parseInt(row.getAttribute("data-row"));
+                if (rowIndex >= currentRow && rowIndex < currentRow + rowsPerClick) {
+                    row.style.display = "block";
+                    rowsDisplayed++;
+                }
+            });
+
+            currentRow += rowsPerClick;
+
+            // Hide the button if all rows are displayed
+            if (currentRow >= Math.ceil(rows.length / 2)) {
+                loadMoreButton.style.display = "none";
+            }
+        });
+    });
 </script>
 
 </html>

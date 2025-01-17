@@ -4,25 +4,25 @@
     <?php get_header('white'); ?>
 </head>
 
-<main class="container mx-auto py-8 px-4 mt-4">
+<main class=" mx-auto py-8 px-4 mt-4">
     <?php if (have_posts()) : ?>
         <?php while (have_posts()) : the_post(); ?>
-            <div class="flex flex-col items-center lg:px-24 lg:py-20">
+            <div class="flex flex-col  items-center lg:px-0 lg:py-20">
                 <!-- Post Title -->
                 <div class="lg:w-4/6 flex justify-center items-center flex-wrap ">
-                    <h1 class="text-5xl font-semibold mb-4 text-center"><?php the_title(); ?></h1>
-                    <p class="text-black text-center opacity-60 mb-8">
+                    <h1 class="text-[65px] font-bold mb-4 text-center"><?php the_title(); ?></h1>
+                    <p class="text-black text-center opacity-60 mb-8 text-2xl">
                         <?php echo get_the_date(); ?> by <?php the_author(); ?>
                     </p>
                 </div>
 
                 <!-- Featured Image -->
-                <div class="lg:w-5/6 rounded-[3rem] overflow-hidden object-contain mb-10">
-                    <?php the_post_thumbnail('large', ['class' => 'w-full h-auto']); ?>
+                <div class="lg:w-[856px] lg:h-[600px] w-[900px] h-[600px] rounded-[3rem] overflow-hidden object-contain mb-10">
+                    <?php the_post_thumbnail('large', ['class' => 'lg:w-[856px] lg:h-[600px] w-[900px] h-[600px] rounded-[3rem] object-fill']); ?> 
                 </div>
 
                 <!-- Post Content -->
-                <div class="prose">
+                <div class="prose lg:text-lg text-[49px] leading-relaxed text-justify px-10  ">
                     <?php the_content(); ?>
 
                     <div class="my-3 py-2">

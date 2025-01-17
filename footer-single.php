@@ -20,23 +20,74 @@
 
         <!-- buttons for pages -->
 
-        <div class="w-full flex flex-col lg:flex-row items-center justify-center absolute bottom-1 gap-2 mr-[20px] lg:gap-3 ">
-            <div class="lg:flex gap-3">
-            <button class="bg-white text-white bg-opacity-35 text-xl rounded-full px-6 py-2 lg:text-lg lg:px-4 lg:py-2">Privacy Policy</button>
-            <button class="bg-white text-white bg-opacity-35 text-xl rounded-full px-6 py-2 lg:text-lg lg:px-4 lg:py-2">Terms Of Service</button>
-            <button class="bg-white text-white bg-opacity-35 text-xl rounded-full px-6 py-2 lg:text-lg lg:px-4 lg:py-2">Cookie Policy</button>
-            </div>
+        <div class="w- flex flex-col  lg:flex-row items-center justify-center  absolute bottom-0 lg:bottom-9 mr-[20px] gap-1 z-30  ">
+        
+        <!-- buttons sm -->
 
-            <div class="lg:flex gap-3">
-            <button class="bg-white text-white bg-opacity-35 text-xl rounded-full px-6 py-2 lg:text-lg lg:px-4 lg:py-2">About Us</button>
-            <button class="bg-white text-white bg-opacity-35 text-xl rounded-full px-6 py-2 lg:text-lg lg:px-4 lg:py-2">Contact Us</button>
-            </div>
-           
-            <div class="absolute lg:bottom-2 lg:left-5 text-[#4384D8] ">
-            <p>© Travel Animator - 2023</p>
-           </div>
+        <div class="lg:hidden  gap-6 lg:gap-2 lg:mr-[20px]">
+  <a href="/privacy-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Privacy Policy
+    </button>
+  </a>
+  <a href="/terms-of-service" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Terms Of Service
+    </button>
+  </a>
+  <a href="/cookie-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Cookie Policy
+    </button>
+  </a>
+</div>
+<div class="lg:hidden">
+<a href="/cookie-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      About Us
+    </button>
+  </a>
+  <a href="/cookie-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Contact Us
+    </button>
+  </a>
+</div>
 
-        </div>
+
+<!-- buttons lg -->
+<div class="lg:flex hidden gap-6 lg:gap-2 lg:mr-[20px] absolute -bottom-8">
+  <a href="/privacy-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Privacy Policy
+    </button>
+  </a>
+  <a href="/terms-of-service" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Terms Of Service
+    </button>
+  </a>
+  <a href="/cookie-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Cookie Policy
+    </button>
+  </a>
+  <a href="/cookie-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      About Us
+    </button>
+  </a>
+  <a href="/cookie-policy" >
+    <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
+      Contact Us
+    </button>
+  </a>
+</div>
+
+
+
+
+</div>
         </div>
     </div>
 

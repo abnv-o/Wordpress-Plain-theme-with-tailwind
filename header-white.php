@@ -8,19 +8,19 @@
 <div class="flex flex-col bg-transparent text-black  px-6 py-4  relative">
   <div class="w-full flex justify-between items-center">
     <!-- Left Section -->
-    <div class="w-full flex items-center gap-8">
-    <a href="<?php echo home_url(); ?>" class=" flex items-center gap-4 lg:gap-2">
+    <div class="w-full flex items-center gap-2">
+    <a href="<?php echo home_url(); ?>" class=" flex items-center gap-1 lg:gap-1">
     <img src="<?php echo get_template_directory_uri(); ?>/assets/logo.png" alt="Travel Animator Logo" class="h-20 w-20 lg:h-12 lg:w-12 object-contain">
     <h1 class="text-4xl lg:text-2xl font-bold tracking-widest">Travel Animator</h1>
 </a>
     </div>
 
     <!-- Right Section for Large Screens -->
-    <div class="hidden lg:flex w-1/2 justify-end gap-8  items-center">
+    <div class="hidden lg:flex w-full justify-end gap-8  items-center">
       <a href="http://support.travelanimator.com/">Forum</a>
       <a href="mailto:connect@lascade.com">Be Our Partner</a>
       <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form">Be An Influencer</a>
-      <button class="getAppButton bg-gradient-to-b from-[#197CFF] to-[#0F4A99] text-white bg-opacity-35 shadow-md rounded-3xl px-2.5 py-1.5 text-center">
+      <button class="getAppButton bg-gradient-to-b from-[#197CFF] to-[#0F4A99] text-white bg-opacity-35 shadow-md rounded-3xl px-4 py-1.5 text-center">
 Get the app
       </button>
     </div>
@@ -63,11 +63,11 @@ Get the app
     >
       Be An Influencer
     </a>
-    <a href="#"
-       class="py-4 text-4xl text-center font-semibold hover:text-blue-600 w-full text-gray-800"
+    <button 
+       class="getAppButton  py-4 text-4xl text-center font-semibold hover:text-blue-600 w-full text-gray-800"
     >
       Get The App
-    </a>
+</button>
   </div>
 </div>
 
@@ -95,15 +95,33 @@ Get the app
 
   document.querySelectorAll(".getAppButton").forEach(button => {
     button.addEventListener("click", function () {
-      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
 
-      if (/android/i.test(userAgent)) {
-        // Redirect to Google Play Store
-        window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
-      } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
-        // Redirect to Apple App Store
-        window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
-      }
+        // Check for iOS devices (iPhone, iPad, iPod)
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Mac devices
+        else if (/Macintosh|MacIntel|MacPPC|Mac68K/.test(userAgent)) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Android devices
+        else if (/android/i.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Check for Windows and Linux users
+        else if (/Win32|Win64|Windows|Linux/.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Default fallback
+        else {
+            // Redirect to a general page if the OS is not identified
+            window.location.href = "https://www.travelanimator.com/get-the-app"; // Replace with your fallback URL
+        }
     });
-  });
+});
 </script>
