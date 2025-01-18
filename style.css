@@ -1580,6 +1580,22 @@ video {
   height: 100%;
 }
 
+.h-\[00px\] {
+  height: 00px;
+}
+
+.h-\[1000px\] {
+  height: 1000px;
+}
+
+.h-\[100px\] {
+  height: 100px;
+}
+
+.h-\[1200px\] {
+  height: 1200px;
+}
+
 .max-h-\[30vh\] {
   max-height: 30vh;
 }
@@ -2887,6 +2903,16 @@ video {
   .lg\:text-xl {
     font-size: 1.25rem;
     line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .\32xl\:h-\[\] {
+    height: ;
+  }
+
+  .\32xl\:h-\[1200px\] {
+    height: 1200px;
   }
 }
 

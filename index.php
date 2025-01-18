@@ -127,7 +127,7 @@
 
 <div id="controls-carousel" class="relative w-full hidden lg:block  " data-carousel="static">
     <!-- Carousel wrapper -->
-    <div class="relative  overflow-hidden rounded-lg h-[700px]">
+    <div class="relative  overflow-hidden rounded-lg h-[700px] 2xl:h-[1200px]">
          <!-- Item 1 -->
         <div class="hidden  duration-700 ease-in-out" data-carousel-item="active">
           <div class="grid grid-cols-4">
