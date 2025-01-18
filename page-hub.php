@@ -145,8 +145,8 @@
           </div>
 
           <!-- Content -->
-          <div class="w-full  px-8  pt-4">
-            <p class="text-[#757575] text-3xl line-clamp-[8]"><?php echo wp_trim_words(get_the_content(), 80, '...'); ?></p>
+          <div class="w-full  px-8  pt-4 overflow-hidden">
+            <p class="text-[#757575] text-[2.6rem] line-clamp-[7]"><?php echo wp_trim_words(get_the_content(), 39, '...'); ?></p>
           </div>
         </div>
       <?php endwhile;

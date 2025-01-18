@@ -127,48 +127,48 @@
 
 <div id="controls-carousel" class="relative w-full hidden lg:block  " data-carousel="static">
     <!-- Carousel wrapper -->
-    <div class="relative  overflow-hidden rounded-lg h-[700px] 2xl:h-[1200px]">
+    <div class="relative  overflow-hidden rounded-lg h-[700px]  ">
          <!-- Item 1 -->
         <div class="hidden  duration-700 ease-in-out" data-carousel-item="active">
           <div class="grid grid-cols-4">
             <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/18.png" alt="carsports " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/18.png" alt="carsports " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/5.png" alt="bike " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/5.png" alt="bike " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/6.png" alt="caravan " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/6.png" alt="caravan " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/35.png" alt="Tcontainer " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/35.png" alt="Tcontainer " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
           
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/34.png" alt="cruisship " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/34.png" alt="cruisship " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/26.png" alt="horse " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/26.png" alt="horse " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/24.png" alt="ksrtc " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/24.png" alt="ksrtc " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/3.png" alt="Metro " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/3.png" alt="Metro " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           </div>
@@ -179,42 +179,42 @@
         <div class="grid grid-cols-4">
             <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/9.png" alt="pickup " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/9.png" alt="pickup " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/22.png" alt="pickup2 " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/22.png" alt="pickup2 " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/17.png" alt="pickupred " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/17.png" alt="pickupred " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/16.png" alt="plane2 " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/16.png" alt="plane2 " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
           
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/31.png" alt="run " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/31.png" alt="run " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/33.png" alt="sailboat " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/33.png" alt="sailboat " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/25.png" alt="sailship " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/25.png" alt="sailship " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/37.png" alt="Tship " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/37.png" alt="Tship " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           </div>
@@ -224,42 +224,42 @@
         <div class="grid grid-cols-4">
             <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/38.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/38.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/36.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/36.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/42.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/42.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/39.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/39.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
           
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/2.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/2.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/20.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/20.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/13.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/13.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/11.png" alt="Travel Animator " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/11.png" alt="Travel Animator " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           </div>
@@ -269,42 +269,42 @@
         <div class="grid grid-cols-4">
             <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/12.png" alt="tanker " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/12.png" alt="tanker " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/10.png" alt="train" class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/10.png" alt="train" class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/32.png" alt="truck2 " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/32.png" alt="truck2 " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/8.png" alt="van " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/8.png" alt="van " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
           
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/30.png" alt="vespa " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/30.png" alt="vespa " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/28.png" alt="bike2 " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/28.png" alt="bike2 " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/29.png" alt="carmini " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/29.png" alt="carmini " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           <div class="flex flex-col items-center">
             
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/27.png" alt="vanyellow " class="object-cover  rounded-[3rem] ">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/3d/27.png" alt="vanyellow " class="object-cover  rounded-[3rem] 2xl:h-[300px]">
           </div>
 
           </div>
@@ -567,8 +567,8 @@
             </div>
 
             <!-- Content -->
-            <div class="w-full  px-8  pt-4">
-              <p class="text-[#757575] text-3xl line-clamp-[10]"><?php echo wp_trim_words(get_the_content(), 80, '...'); ?></p>
+            <div class="w-full  px-8  pt-4 overflow-hidden">
+              <p class="text-[#757575] text-[2.6rem] line-clamp-[7]"><?php echo wp_trim_words(get_the_content(), 39, '...'); ?></p>
             </div>
           </div>
         <?php endwhile;
