@@ -434,8 +434,11 @@
             <img src="<?php echo get_template_directory_uri(); ?>/assets/featurecard2.png" alt="featurecard2" class="object-cover rounded-[3rem]">
           </div>
 
-          <div class="h-[800px] w-[632px]flex flex-col   bg-[#D0A200] rounded-[3rem]">
+          <div class="h-[800px] w-[632px]flex flex-col   bg-[#D0A200] rounded-[3rem] relative">
             <img src="<?php echo get_template_directory_uri(); ?>/assets/featurecard3.png" alt="Travel Animator Logo" class="object-contain h-[800px] w-[632px]  rounded-[3rem]">
+            <div class="absolute -bottom-28 -right-20 z-10">
+          <img src="<?php echo get_template_directory_uri(); ?>/assets/logosticker.svg" alt="Travel Animator Logo" class="object-contain ">
+        </div>
 
           </div>
         </div>
@@ -443,10 +446,7 @@
 
 
 
-        <div class="absolute -bottom-28 right-0 z-10">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/logosticker.svg" alt="Travel Animator Logo" class="object-contain ">
-        </div>
-
+        
       </div>
 
 
