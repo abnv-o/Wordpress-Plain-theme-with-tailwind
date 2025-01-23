@@ -116,35 +116,33 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
 
 
       <!-- Reviews Section -->
-      <section id="reviews" class="hidden lg:flex flex-col container mx-auto py-36 mt-20 mb-[43rem] lg:mb-0 lg:py-12">
-  <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
-  <div class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-10 lg:gap-6 mb-64">
-    <?php
-    $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => 8));
-    if ($reviews_query->have_posts()) :
-      while ($reviews_query->have_posts()) : $reviews_query->the_post(); ?>
-        <div class=" lg:w-[278px] lg:h-[312px] bg-white shadow-lg rounded-[6rem] lg:rounded-[3rem] flex flex-col ">
-
-        <!-- head -->
-         <div class="flex   gap-6 items-center p-3 lg:p-2 ">
-             <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-16 h-16  rounded-full  object-contain">
-             <h3 class="text-5xl lg:text-xl font-medium text-[#0B161C]"><?php the_title(); ?></h3> 
-         </div>
-
-         <!-- content -->
-          <div class="w-full h-full px-4 py-4 lg:py-2 lg:px-3 lg:rounded-[3rem]">
-          <p class="text-[#757575] text-3xl lg:text-sm"><?php echo wp_trim_words(get_the_content(), 50, '...'); ?></p>
+      <section id="reviews" class="hidden lg:flex flex-col container mx-auto py-36 mt-20  lg:mb-0 ">
+    <h2 class="text-6xl lg:text-4xl font-bold text-center mb-16">Real reviews from the road</h2>
+    <div class="grid grid-cols-1 justify-items-center lg:grid-cols-4 gap-6  mb-24">
+      <?php
+      $reviews_query = new WP_Query(array('post_type' => 'reviews', 'posts_per_page' => 8));
+      if ($reviews_query->have_posts()) :
+        while ($reviews_query->have_posts()) : $reviews_query->the_post(); ?>
+          <div class="bg-white bg-opacity-5 shadow-xl  rounded-[6rem] lg:rounded-[3rem]  p-6 text-center flex flex-col items-center w-full min-h-[30vh] max-h-[30vh] lg:min-h-[50vh] lg:max-h-[50vh] overflow-hidden">
+            <div class="flex justify-start items-center h-1/4  gap-12 lg:gap-6 w-full">
+              <?php if (has_post_thumbnail()) : ?>
+                <img src="<?php the_post_thumbnail_url('thumbnail'); ?>" alt="<?php the_title(); ?>" class="w-28 h-28 lg:w-20 lg:h-20  rounded-full lg:rounded-full object-contain">
+              <?php else : ?>
+                <div class="w-24 h-24 rounded-full bg-gray-200 mb-4"></div>
+              <?php endif; ?>
+              <h3 class="text-5xl lg:text-xl font-medium text-[#0B161C]"><?php the_title(); ?></h3>
+            </div>
+            <div class="flex flex-wrap justify-center items-start h-3/4 overflow-hidden mt-6 p-8 lg:p-0">
+              <p class="text-[#757575]  text-3xl lg:text-lg  text-start line-clamp-[8]"><?php echo wp_trim_words(get_the_content(), 100, '...'); ?></p>
+            </div>
           </div>
-
-
-        </div>
-      <?php endwhile;
-    else : ?>
-      <p class="text-center col-span-3 text-gray-500">No reviews available at the moment.</p>
-    <?php endif;
-    wp_reset_postdata(); ?>
-  </div>
-</section>
+        <?php endwhile;
+      else : ?>
+        <p class="text-center col-span-3 text-gray-500">No reviews available at the moment.</p>
+      <?php endif;
+      wp_reset_postdata(); ?>
+    </div>
+  </section>
 
 
 <!-- review sm -->

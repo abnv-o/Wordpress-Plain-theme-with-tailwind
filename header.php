@@ -16,9 +16,11 @@
 
     <!-- Right Section for Large Screens -->
     <div class="hidden lg:flex w-1/2 justify-end gap-8  items-center">
-      <a href="http://support.travelanimator.com/">Forum</a>
-      <a href="mailto:connect@lascade.com">Be Our Partner</a>
-      <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form">Be An Influencer</a>
+    <a href="http://support.travelanimator.com/" class="hover:text-gray-300">Forum</a>
+      <a href="mailto:connect@lascade.com" class="hover:text-gray-300">Be Our Partner</a>
+
+      <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form" class="hover:text-gray-300">Be An Influencer</a>
+      <a href="/hub" class="hover:text-gray-300">Blogs</a>
       <button class="getAppButton bg-[#6D93C657] bg-opacity-35 shadow-md rounded-3xl px-4 py-1.5 text-center">
 Get the app
       </button>
@@ -49,6 +51,7 @@ Get the app
     <a href="http://support.travelanimator.com/" class="py-2 text-xl text-center hover:text-blue-600">Forum</a>
     <a href="mailto:connect@lascade.com" class="py-2 text-xl text-center hover:text-blue-600">Be Our Partner</a>
     <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form" class="py-2 text-xl text-center hover:text-blue-600">Be An Influencer</a>
+    <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form" class="py-2 text-xl text-center hover:text-blue-600">Blogs</a>
     <a href
       class="py-2 text-xl text-center hover:text-blue-600"
     >

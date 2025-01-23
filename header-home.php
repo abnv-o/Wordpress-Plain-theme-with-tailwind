@@ -16,10 +16,11 @@
 
     <!-- Right Section for Large Screens -->
     <div class="hidden lg:flex w-1/2 justify-end gap-8  items-center">
-      <a href="http://support.travelanimator.com/">Forum</a>
-      <a href="mailto:connect@lascade.com">Be Our Partner</a>
+      <a href="http://support.travelanimator.com/" class="hover:text-gray-300">Forum</a>
+      <a href="mailto:connect@lascade.com" class="hover:text-gray-300">Be Our Partner</a>
 
-      <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form">Be An Influencer</a>
+      <a href="https://airtable.com/appbc8jMEFA2bbnzx/pagwP6ZWi67qw4j3b/form" class="hover:text-gray-300">Be An Influencer</a>
+      <a href="/hub" class="hover:text-gray-300">Blogs</a>
       <button class="getAppButton bg-[#6D93C657] bg-opacity-35 shadow-md rounded-3xl px-4 py-1.5 text-center">
 Get the app
       </button>
@@ -62,6 +63,11 @@ Get the app
        class="py-4 text-4xl text-center font-semibold hover:text-blue-600 border-b border-gray-300 w-full text-white "
     >
       Be An Influencer
+    </a>
+    <a href="/hub"
+       class="py-4 text-4xl text-center font-semibold hover:text-blue-600 border-b border-gray-300 w-full text-white "
+    >
+      Blogs
     </a>
     <a href="#"
        class="py-4 text-4xl text-center font-semibold hover:text-blue-600 w-full border-b border-gray-300 text-white "
