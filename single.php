@@ -22,7 +22,7 @@
                 </div>
 
                 <!-- Post Content -->
-                <div class="prose lg:text-lg text-[49px] leading-relaxed text-justify px-10  ">
+                <div class="prose lg:text-lg text-[49px] leading-relaxed text-left px-10  ">
                     <?php the_content(); ?>
 
                     <div class="my-3 py-2">
