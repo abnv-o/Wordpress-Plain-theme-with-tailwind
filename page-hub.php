@@ -79,7 +79,7 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
                 <div class="w-full h-3/4 lg:h-[343px] lg:w-[380px] overflow-hidden rounded-[4rem] lg:rounded-[3rem] flex ">
                     <?php if (has_post_thumbnail()) : ?>
                         <a href="<?php the_permalink(); ?>" class="block w-full h-full">
-                            <img src="<?php the_post_thumbnail_url('medium'); ?>" alt="<?php the_title(); ?>" class="h-full w-full object-fill rounded-[3rem]">
+                            <img src="<?php the_post_thumbnail_url('medium'); ?>" alt="<?php the_title(); ?>" class="h-full w-full object-cover rounded-[3rem]">
                         </a>
                     <?php endif; ?>
                 </div>

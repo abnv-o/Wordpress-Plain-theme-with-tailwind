@@ -360,70 +360,76 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
       </div>
 
 
-      <!-- insta posts -->
       <div class="hidden w-full lg:flex flex-col items-center gap-12 my-10 px-8 ">
 
-        <h1 class="text-4xl font-medium">Travel Animator's Viral Favorites</h1>
+<h1 class="text-4xl font-medium">Travel Animator's Viral Favorites</h1>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
-          <?php
-          $insta_query = new WP_Query(array(
-            'post_type' => 'instagram_post',
-            'posts_per_page' => 4, // Show all posts
-            'order' => 'DESC', // Show latest posts first
-          ));
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
+  <?php
+  $insta_query = new WP_Query(array(
+    'post_type' => 'instagram_post',
+    'posts_per_page' => 4,
+    'order' => 'DESC',
+  ));
 
-          if ($insta_query->have_posts()) :
-            while ($insta_query->have_posts()) : $insta_query->the_post();
-              // Fetch custom field for profile picture
-              $profile_picture = get_field('profile_picture'); // ACF field for profile picture
-              $name = get_field('name'); // ACF field for name
-          ?>
-              <div class="bg-[#172228] w-full h-[635px]  flex flex-col items-center rounded-[32px] shadow-md ">
-                <!-- Header -->
-                <div class="w-full flex justify-between items-center mb-4 p-2">
-                  <div class="flex items-center gap-4">
-                    <!-- Profile Picture -->
-                    <?php if ($profile_picture): ?>
-                      <img src="<?php echo esc_url($profile_picture['url']); ?>" alt="Profile" class="w-12 h-12 rounded-full object-cover">
-                    <?php else: ?>
-                      <div class="w-16 h-16 rounded-full bg-gray-200"></div> <!-- Placeholder if no image -->
-                    <?php endif; ?>
-
-                    <!-- Profile Name and Post Title -->
-                    <div>
-                      <h3 class="text-white text-lg font-bold"><?php echo esc_html($name); ?></h3>
-                      <p class="text-gray-400 text-xl"><?php the_title(); ?></p>
-                    </div>
-                  </div>
-                  <span class="text-white text-xl font-bold">...</span>
-                </div>
-
-                <!-- Content Image -->
-                <div class="w-full h-3/4 mb-4">
-                  <?php if (has_post_thumbnail()) : ?>
-                    <img src="<?php the_post_thumbnail_url('large'); ?>" alt="<?php the_title(); ?>" class="w-full h-full object-cover">
-                  <?php endif; ?>
-                </div>
-
-                <!-- Footer -->
-                <div class="w-full flex flex-col items-start px-2 py-4">
-                  <div class="flex justify-center items-center">
-                    <img src="<?php echo get_template_directory_uri(); ?>/assets/instaicons.png" alt="Travel Animator QR Code" class="object-contain">
-                  </div>
-                  <p class="text-white text-sm">Liked by travel animator and others</p>
-                  <p class="text-white text-sm">Travel animator is awesome <span class="text-[#197BFF]">#travelanimator</span></p>
-                </div>
+  if ($insta_query->have_posts()) :
+    while ($insta_query->have_posts()) : $insta_query->the_post();
+      $profile_picture = get_field('profile_picture'); // ACF field for profile picture
+      $name = get_field('name'); // ACF field for name
+      $video = get_field('video'); // ACF field for video
+      $redirect_link = get_field('redirect_link'); // ACF field for redirect link
+  ?>
+      <a href="<?php echo esc_url($redirect_link); ?>" target="_blank" class="block">
+        <div class="bg-[#172228] w-full h-[635px] flex flex-col items-center rounded-[32px] shadow-md ">
+          <!-- Header -->
+          <div class="w-full flex justify-between items-center mb-2 p-2">
+            <div class="flex items-center gap-4">
+              <?php if ($profile_picture): ?>
+                <img src="<?php echo esc_url($profile_picture['url']); ?>" alt="Profile" class="w-12 h-12 rounded-full object-cover">
+              <?php else: ?>
+                <div class="w-16 h-16 rounded-full bg-gray-200"></div>
+              <?php endif; ?>
+              <div>
+                <h3 class="text-white text-lg font-bold"><?php echo esc_html($name); ?></h3>
+                <p class="text-gray-400 text-xl"><?php the_title(); ?></p>
               </div>
-            <?php endwhile;
-          else : ?>
-            <p class="text-white">No posts available.</p>
-          <?php endif;
-          wp_reset_postdata();
-          ?>
-        </div>
+            </div>
+            <span class="text-white text-xl font-bold">...</span>
+          </div>
 
-      </div>
+          <!-- Video -->
+          <div class="w-full h-3/4 mb-1">
+            <?php if ($video): ?>
+              <video class="w-full h-full object-cover " controls>
+                <source src="<?php echo esc_url($video['url']); ?>" type="video/mp4" class="object-contain">
+                Your browser does not support the video tag.
+              </video>
+            <?php else: ?>
+              <p class="text-white">No video available.</p>
+            <?php endif; ?>
+          </div>
+
+          <!-- Footer -->
+          <div class="w-full flex flex-col items-start px-2 py-4">
+            <div class="flex justify-center items-center">
+              <img src="<?php echo get_template_directory_uri(); ?>/assets/instaicons.png" alt="Travel Animator QR Code" class="object-contain">
+            </div>
+            <p class="text-white text-sm">Liked by travel animator and others</p>
+            <p class="text-white text-sm">Travel animator is awesome <span class="text-[#197BFF]">#travelanimator</span></p>
+          </div>
+        </div>
+      </a>
+    <?php endwhile;
+  else : ?>
+    <p class="text-white">No posts available.</p>
+  <?php endif;
+  wp_reset_postdata();
+  ?>
+</div>
+
+</div>
+
+
 
 
       <!-- lg collage -->
