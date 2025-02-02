@@ -1362,10 +1362,6 @@ video {
   margin-top: 3.5rem;
 }
 
-.mt-16 {
-  margin-top: 4rem;
-}
-
 .mt-2 {
   margin-top: 0.5rem;
 }
@@ -1396,13 +1392,6 @@ video {
 
 .mt-\[250px\] {
   margin-top: 250px;
-}
-
-.line-clamp-\[10\] {
-  overflow: hidden;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 10;
 }
 
 .line-clamp-\[7\] {
@@ -1545,10 +1534,6 @@ video {
 
 .h-\[80vh\] {
   height: 80vh;
-}
-
-.h-\[90vh\] {
-  height: 90vh;
 }
 
 .h-\[930px\] {
@@ -2116,11 +2101,6 @@ video {
   padding-bottom: 2.5rem;
 }
 
-.py-16 {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
 .py-2 {
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
@@ -2299,10 +2279,6 @@ video {
   letter-spacing: 0.1em;
 }
 
-.text-\[\#\#D9D9D9C2\] {
-  color: ##D9D9D9C2;
-}
-
 .text-\[\#0080FF\] {
   --tw-text-opacity: 1;
   color: rgb(0 128 255 / var(--tw-text-opacity, 1));
@@ -2375,10 +2351,6 @@ video {
 
 .opacity-30 {
   opacity: 0.3;
-}
-
-.opacity-35 {
-  opacity: 0.35;
 }
 
 .opacity-50 {
@@ -2561,10 +2533,6 @@ video {
     height: 75%;
   }
 
-  .lg\:h-\[285px\] {
-    height: 285px;
-  }
-
   .lg\:h-\[32px\] {
     height: 32px;
   }
@@ -2627,10 +2595,6 @@ video {
 
   .lg\:w-\[141px\] {
     width: 141px;
-  }
-
-  .lg\:w-\[255px\] {
-    width: 255px;
   }
 
   .lg\:w-\[380px\] {

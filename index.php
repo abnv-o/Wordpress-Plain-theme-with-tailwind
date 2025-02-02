@@ -365,7 +365,7 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
 <h1 class="text-4xl font-medium">Travel Animator's Viral Favorites</h1>
 
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
-  <?php
+<?php
   $insta_query = new WP_Query(array(
     'post_type' => 'instagram_post',
     'posts_per_page' => 4,
@@ -378,6 +378,10 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
       $name = get_field('name'); // ACF field for name
       $video = get_field('video'); // ACF field for video
       $redirect_link = get_field('redirect_link'); // ACF field for redirect link
+      $insta_content = get_field('insta_content'); // ACF field for post content
+      
+      // Limit the content to 20 words and add "..."
+      $limited_content = $insta_content ? wp_trim_words($insta_content, 12, '...') : 'No content available.';
   ?>
       <a href="<?php echo esc_url($redirect_link); ?>" target="_blank" class="block">
         <div class="bg-[#172228] w-full h-[635px] flex flex-col items-center rounded-[32px] shadow-md ">
@@ -414,8 +418,8 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
             <div class="flex justify-center items-center">
               <img src="<?php echo get_template_directory_uri(); ?>/assets/instaicons.png" alt="Travel Animator QR Code" class="object-contain">
             </div>
-            <p class="text-white text-sm">Liked by travel animator and others</p>
-            <p class="text-white text-sm">Travel animator is awesome <span class="text-[#197BFF]">#travelanimator</span></p>
+            
+            <p class="text-white text-sm"><?php echo esc_html($limited_content); ?></p>
           </div>
         </div>
       </a>
@@ -424,7 +428,10 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
     <p class="text-white">No posts available.</p>
   <?php endif;
   wp_reset_postdata();
-  ?>
+?>
+
+
+
 </div>
 
 </div>
