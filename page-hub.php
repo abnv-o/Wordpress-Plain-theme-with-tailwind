@@ -287,13 +287,13 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
 
  <div class="flex flex-col mt-12 w-full gap-8">
   <!-- Google Play Button -->
-  <button class="getAppButton bg-white  text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4 hover:bg-gray-200 z-40">
+  <button class="getPlayButton bg-white  text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4 hover:bg-gray-200 z-40">
     <img src="<?php echo get_template_directory_uri(); ?>/assets/playstore.png" alt="Travel Animator Playstore" class="ml-6 w-8 h-10 object-contain">
     Google Play 
   </button>
 
   <!-- App Store Button -->
-  <button class="getAppButton bg-white  text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4 hover:bg-gray-200 z-40">
+  <button class="getAppleButton bg-white  text-black w-full py-8 rounded-3xl text-4xl font-medium flex items-center justify-center gap-4 hover:bg-gray-200 z-40">
     <img src="<?php echo get_template_directory_uri(); ?>/assets/appstore.png" alt="Travel Animator App Store" class="w-10 h-10 object-contain">
     App Store 
   </button>
@@ -365,5 +365,71 @@ src="https://www.facebook.com/tr?id=339960005585947&ev=PageView&noscript=1"
         }
     });
 });
+
+// playstore only
+document.querySelectorAll(".getPlayButton").forEach(button => {
+    button.addEventListener("click", function () {
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+        // Check for iOS devices (iPhone, iPad, iPod)
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            // Redirect to Apple App Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Check for Mac devices
+        else if (/Macintosh|MacIntel|MacPPC|Mac68K/.test(userAgent)) {
+            // Redirect to Apple App Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Check for Android devices
+        else if (/android/i.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Check for Windows and Linux users
+        else if (/Win32|Win64|Windows|Linux/.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1";
+        }
+        // Default fallback
+        else {
+            // Redirect to a general page if the OS is not identified
+            window.location.href = "https://play.google.com/store/apps/details?id=com.travelanimator.routemap&hl=en_IN&pli=1"; // Replace with your fallback URL
+        }
+    });
+});
+// apple only
+  document.querySelectorAll(".getAppleButton").forEach(button => {
+    button.addEventListener("click", function () {
+        const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+        // Check for iOS devices (iPhone, iPad, iPod)
+        if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Mac devices
+        else if (/Macintosh|MacIntel|MacPPC|Mac68K/.test(userAgent)) {
+            // Redirect to Apple App Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Android devices
+        else if (/android/i.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Check for Windows and Linux users
+        else if (/Win32|Win64|Windows|Linux/.test(userAgent)) {
+            // Redirect to Google Play Store
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";
+        }
+        // Default fallback
+        else {
+            // Redirect to a general page if the OS is not identified
+            window.location.href = "https://apps.apple.com/in/app/travelanimator-journey-route/id6462844561";; // Replace with your fallback URL
+        }
+    });
+});
+
 </script>
 </html>

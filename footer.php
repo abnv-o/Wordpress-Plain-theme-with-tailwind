@@ -43,12 +43,12 @@
   </a>
 </div>
 <div class="lg:hidden">
-<a href="/cookie-policy" >
+<a href="/about-us" >
     <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       About Us
     </button>
   </a>
-  <a href="/cookie-policy" >
+  <a href="/contact-us" >
     <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-2 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       Contact Us
     </button>
@@ -73,12 +73,12 @@
       Cookie Policy
     </button>
   </a>
-  <a href="/cookie-policy" >
+  <a href="/about-us" >
     <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       About Us
     </button>
   </a>
-  <a href="/cookie-policy" >
+  <a href="/contact-us" >
     <button class="bg-white text-white bg-opacity-30 text-xl rounded-full px-6 py-3 lg:text-sm lg:w-[141px] lg:h-[32px] lg:p-0">
       Contact Us
     </button>
