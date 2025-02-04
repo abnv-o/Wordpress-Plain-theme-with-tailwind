@@ -5,7 +5,7 @@
 ?>
 
 <!-- Navbar -->
-<div id="header" class=" bg-transparent lg:h-[735px] flex flex-col  lg:bg-gradient-to-b from-[#0F4A99] to-[#197CFF] text-white mt-4 mx-4  rounded-[2rem] relative overflow-hidden">
+<div id="header" class=" w-full bg-transparent lg:h-[735px] flex flex-col  lg:bg-gradient-to-b from-[#0F4A99] to-[#197CFF] text-white mt-4 mx-4  rounded-[2rem] relative overflow-hidden">
   <div class="w-full flex justify-between items-center px-6 py-4 z-10 overflow-hidden">
     <!-- Left Section -->
     <a href="<?php echo home_url(); ?>" class="w-1/2 flex items-center gap-0 lg:gap-1 ">
