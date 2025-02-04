@@ -390,7 +390,7 @@
 
      </div>
     <!-- cards lg -->
-     <div class="hidden   w-[] h-[1144px] lg:flex flex-col items-center gap-8 mt-32">
+     <div class="hidden lg:flex flex-col items-center gap-8 mt-32">
       <div class="w-full relative flex flex-col items-center">
       <img src="<?php echo get_template_directory_uri(); ?>/assets/featurecard1.png" alt="tile1 " class="object-cover ">
       <img src="<?php echo get_template_directory_uri(); ?>/assets/earthsticker.svg" alt="travel" class="object-cover absolute -top-10 -left-10 ">
