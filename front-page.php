@@ -317,7 +317,7 @@
       $limited_content = $insta_content ? wp_trim_words($insta_content, 12, '...') : 'No content available.';
   ?>
       <a href="<?php echo esc_url($redirect_link); ?>" target="_blank" class="block">
-        <div class="bg-[#172228] w-full h-[635px] flex flex-col items-center rounded-[32px] shadow-md ">
+        <div class="bg-[#172228] w-full  flex flex-col items-center rounded-[32px] shadow-md ">
           <!-- Header -->
           <div class="w-full flex justify-between items-center mb-2 p-2">
             <div class="flex items-center gap-4">
