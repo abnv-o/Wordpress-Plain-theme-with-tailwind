@@ -1,12 +1,16 @@
+/** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
     './*.php',
     './**/*.php',
-    './**/**/*.php',
-    './**/*.html',
+    './js/*.js',
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+    },
   },
-  plugins: [require('@tailwindcss/typography')],
+  plugins: [],
 };

@@ -1,18 +1,16 @@
 {
-  "name": "tail",
+  "name": "plain-wordpress-theme",
   "version": "1.0.0",
+  "description": "A clean, minimal WordPress theme with Tailwind CSS",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build-css": "tailwindcss -i ./src/input.css -o ./style.css --watch",
+    "build-css-prod": "tailwindcss -i ./src/input.css -o ./style.css --minify"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": ["wordpress", "theme", "tailwind", "minimal"],
+  "author": "Your Name",
+  "license": "MIT",
   "devDependencies": {
     "tailwindcss": "^3.4.17"
-  },
-  "dependencies": {
-    "@tailwindcss/typography": "^0.5.16"
   }
 }
